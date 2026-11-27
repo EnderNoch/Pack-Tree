@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "pack-tree",
+	"version": "${version}",
+	"name": "Pack Tree",
+	"description": "Groups resource packs with similar names into folders on the pack selection screen. Only the look changes: the pack order stays exactly as it is.",
+	"authors": [
+		"EnderNoch"
+	],
+	"contact": {
+		"homepage": "https://github.com/EnderNoch/Pack-Tree",
+		"sources": "https://github.com/EnderNoch/Pack-Tree",
+		"issues": "https://github.com/EnderNoch/Pack-Tree/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/pack-tree/icon.png",
+	"environment": "client",
+	"mixins": [
+		"pack-tree.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	}
+}
