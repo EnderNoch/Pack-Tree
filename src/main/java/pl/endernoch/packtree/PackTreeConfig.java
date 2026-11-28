@@ -37,19 +37,20 @@ public final class PackTreeConfig {
 
 	/** The JSON shape of config/pack-tree.json. */
 	public static final class Settings {
-		/** Group packs whose names start with the same word, even without a rule below. */
-		public boolean autoGroup = true;
+		/** Also group packs whose names start with the same word, without a rule below. Off by default. */
+		public boolean autoGroup = false;
 		/** A folder is only made for at least this many packs in a row. */
 		public int minGroupSize = 2;
-		/** Named folders; a pack goes into the first rule with a matching pattern. */
-		public List<GroupRule> groups = new ArrayList<>(List.of(
-			new GroupRule("Fresh Animations", List.of("FreshAnimations*", "Fresh Animations*", "FA+*"))
-		));
+		/**
+		 * Named folders; a pack goes into the first rule with a matching pattern. The Group button on the pack
+		 * screen adds rules here with the packs' exact ids.
+		 */
+		public List<GroupRule> groups = new ArrayList<>();
 	}
 
 	public static final class GroupRule {
 		public String name;
-		/** Matched against the pack's name and its file name; * is any text, ? one character, case ignored. */
+		/** Matched against the pack's id, name and file name; * is any text, ? one character, case ignored. */
 		public List<String> packs;
 
 		public GroupRule(String name, List<String> packs) {
@@ -131,6 +132,52 @@ public final class PackTreeConfig {
 	public static synchronized List<CompiledGroup> groups() {
 		settings();
 		return compiledGroups;
+	}
+
+	/** Puts the packs into a folder with this name, taking them out of any other folder made by rules. */
+	public static synchronized void addGroup(String name, List<String> packIds) {
+		Settings current = settings();
+		for (GroupRule rule : current.groups) {
+			if (rule != null && rule.packs != null) {
+				rule.packs = new ArrayList<>(rule.packs);
+				rule.packs.removeIf(pattern -> packIds.stream().anyMatch(id -> id.equalsIgnoreCase(pattern)));
+			}
+		}
+		current.groups.removeIf(rule -> rule == null || rule.packs == null || rule.packs.isEmpty());
+
+		GroupRule target = null;
+		for (GroupRule rule : current.groups) {
+			if (rule.name != null && rule.name.trim().equalsIgnoreCase(name)) {
+				target = rule;
+				break;
+			}
+		}
+		if (target == null) {
+			current.groups.add(new GroupRule(name, new ArrayList<>(packIds)));
+		} else {
+			target.packs.addAll(packIds);
+		}
+		save(current);
+	}
+
+	/** Removes the folder rule with this name; its packs go back to standing on their own. */
+	public static synchronized void removeGroup(String name) {
+		Settings current = settings();
+		if (current.groups.removeIf(rule -> rule != null && rule.name != null && rule.name.trim().equalsIgnoreCase(name))) {
+			save(current);
+		}
+	}
+
+	private static void save(Settings current) {
+		try {
+			Files.createDirectories(SETTINGS.getParent());
+			Files.writeString(SETTINGS, GSON.toJson(current));
+		} catch (IOException e) {
+			LOGGER.warn("Could not write {}", SETTINGS, e);
+		}
+		// Read it back so the compiled patterns and the file time match what was just written.
+		settings = null;
+		settings();
 	}
 
 	public static synchronized boolean isExpanded(String key) {

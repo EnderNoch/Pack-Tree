@@ -1,4 +1,13 @@
 {
 	"pack-tree.narration.open": "Folder %s, paczek: %s, otwarty",
-	"pack-tree.narration.closed": "Folder %s, paczek: %s, zamknięty"
+	"pack-tree.narration.closed": "Folder %s, paczek: %s, zamknięty",
+	"pack-tree.new_group": "Nowa grupa: zaznacz paczki i potwierdź",
+	"pack-tree.expand_all": "Rozwiń wszystkie foldery",
+	"pack-tree.collapse_all": "Zwiń wszystkie foldery",
+	"pack-tree.confirm": "Utwórz grupę (zaznacz co najmniej 2 paczki w jednej liście)",
+	"pack-tree.confirm.count": "Utwórz grupę z %s paczek",
+	"pack-tree.cancel": "Anuluj",
+	"pack-tree.ungroup": "Usuń folder (paczki zostają)",
+	"pack-tree.name.title": "Nowy folder",
+	"pack-tree.name.label": "Nazwa folderu"
 }

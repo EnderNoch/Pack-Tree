@@ -8,6 +8,11 @@ import net.minecraft.client.gui.screens.packs.TransferableSelectionList;
 /** A normal vanilla pack row, moved right inside an open folder, with a tree line on the left. */
 public class ChildPackEntry extends TransferableSelectionList.PackEntry {
 	public static final int INDENT = 10;
+	/**
+	 * While ticking packs, a click toggles the checkbox only left of this many pixels from the row's right edge:
+	 * mods such as Respackopts put their own buttons (through LibJF) at the right end of the row.
+	 */
+	public static final int RIGHT_BUTTONS_ROOM = 40;
 	private static final int LINE_COLOR = 0xFF606060;
 	private final boolean last;
 

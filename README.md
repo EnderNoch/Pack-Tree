@@ -1,9 +1,9 @@
 # Pack Tree
 
-A small Fabric mod for Minecraft 26.3 that tidies up the resource pack screen: packs with similar
-names go into folders you can open and close, like a tree view. Handy when you have many add-ons
-for one pack, such as the Fresh Animations extensions. It only changes how the list looks — the
-packs and the order the game loads them in stay exactly the same.
+A small Fabric mod for Minecraft 26.3 that tidies up the resource pack screen: press **New group**,
+tick a few packs and confirm, and they go into a folder you can open and close, like a tree view.
+Handy when you have many add-ons for one pack, such as the Fresh Animations extensions. It only
+changes how the list looks — the packs and the order the game loads them in stay exactly the same.
 
 *[Po polsku niżej.](#po-polsku)*
 
@@ -11,14 +11,18 @@ packs and the order the game loads them in stay exactly the same.
 
 ## How it works
 
+- **Three buttons sit right of the search box: New group, Open all folders and Close all folders.**
+- **New group puts a checkbox on every pack's icon.** Tick two or more packs in one list (the
+  checkbox on a folder ticks all of its packs), then press the green tick and name the folder. The
+  name starts as what the ticked packs' names have in common. The red cross or Esc cancels. The
+  checkbox is on the left, so buttons other mods add at the right end of a row, such as
+  Respackopts' settings button, still work.
+- **Hover a folder and click × at its right end to remove it.** The packs stay where they are.
 - **A folder only holds packs that already stand next to each other.** If another pack sits between
-  two packs of the same group, you get two folders. So reading the tree from top to bottom always
-  gives the real order, and moving packs up and down works the same as in vanilla.
-- **Packs are grouped by the first word of their name** (`FA+Creepers` and `FA+Spiders` → `FA`),
-  and by the rules in `config/pack-tree.json`. A folder is named after what its packs' names have
-  in common, or after its rule.
+  two packs of the same folder, you get two folders with the same name. So reading the tree from top
+  to bottom always gives the real order, and moving packs works the same as in vanilla.
 - **Click a folder row to open or close it.** With the keyboard: Enter or Space, ← closes, → opens.
-  Folders start closed and remember their state in `config/pack-tree-expanded.json`.
+  Folders remember their state in `config/pack-tree-expanded.json`.
 - **A pack you just turned on, turned off or moved stays in sight:** its folder opens by itself.
 - **While you type in the search box, folders with matching packs are open.**
 
@@ -31,28 +35,28 @@ packs and the order the game loads them in stay exactly the same.
 
 ## Settings
 
-`config/pack-tree.json` is created on the first start and read again whenever it changes, even
-with the game running:
+Folders are saved in `config/pack-tree.json`, which is read again whenever it changes, even with
+the game running. You can also write rules there by hand:
 
 ```json
 {
-  "autoGroup": true,
+  "autoGroup": false,
   "minGroupSize": 2,
   "groups": [
     {
       "name": "Fresh Animations",
-      "packs": ["FreshAnimations*", "Fresh Animations*", "FA+*"]
+      "packs": ["FreshAnimations*", "FA+*"]
     }
   ]
 }
 ```
 
-- **`autoGroup`** — group packs by the first word of their name. Set it to `false` to use only the
-  rules below.
+- **`groups`** — named folders. Each entry in `packs` is matched against the pack's id, name and file
+  name; `*` is any text, `?` one character, case doesn't matter. New group saves the packs'
+  exact ids. A pack goes into the first folder that matches it.
+- **`autoGroup`** — also group packs whose names start with the same word, without a rule. Off by
+  default.
 - **`minGroupSize`** — the smallest number of packs in a row that makes a folder (at least 2).
-- **`groups`** — named folders. Each pattern is matched against the pack's name and its file name;
-  `*` is any text, `?` one character, case doesn't matter. A pack goes into the first rule that
-  matches it.
 
 ## Good to know
 
@@ -82,17 +86,22 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 ## Po polsku
 
-Mały mod Fabric do Minecrafta 26.3, który porządkuje ekran paczek zasobów: paczki o podobnych
-nazwach trafiają do folderów, które można otwierać i zamykać, jak w drzewie. Przydaje się przy
-wielu dodatkach do jednej paczki, np. rozszerzeniach Fresh Animations. Zmienia tylko wygląd listy —
-paczki i kolejność, w jakiej gra je wczytuje, zostają dokładnie takie same.
+Mały mod Fabric do Minecrafta 26.3, który porządkuje ekran paczek zasobów: klikasz **Nowa grupa**,
+zaznaczasz kilka paczek, potwierdzasz i trafiają do folderu, który można otwierać i zamykać, jak w
+drzewie. Przydaje się przy wielu dodatkach do jednej paczki, np. rozszerzeniach Fresh Animations.
+Zmienia tylko wygląd listy — paczki i kolejność, w jakiej gra je wczytuje, zostają dokładnie takie
+same.
 
+- **Obok wyszukiwarki są trzy przyciski: Nowa grupa, Rozwiń wszystkie i Zwiń wszystkie.**
+- **Nowa grupa pokazuje ptaszki na ikonach paczek.** Zaznacz co najmniej dwie paczki w jednej liście
+  (ptaszek na folderze zaznacza wszystkie jego paczki), potem zielony ptaszek u góry i nazwa folderu.
+  Czerwony krzyżyk albo Esc anuluje. Ptaszek jest po lewej, więc przyciski innych modów z prawej
+  strony wiersza (np. ustawienia Respackopts) dalej działają.
+- **× po prawej stronie folderu (po najechaniu) usuwa folder**, paczki zostają na miejscu.
 - **Folder obejmuje tylko paczki, które już stoją obok siebie.** Gdy między nimi jest inna paczka,
-  powstają dwa foldery, więc drzewo czytane od góry do dołu zawsze daje prawdziwą kolejność.
-- **Grupowanie po pierwszym słowie nazwy** i według reguł w `config/pack-tree.json` (domyślnie
-  reguła „Fresh Animations” dla `FreshAnimations*` i `FA+*`).
+  powstają dwa foldery o tej samej nazwie, więc drzewo czytane od góry zawsze daje prawdziwą kolejność.
 - **Kliknięcie w wiersz folderu otwiera go albo zamyka**; z klawiatury Enter lub Spacja, ← zamyka,
-  → otwiera. Stan folderów zapisuje się w `config/pack-tree-expanded.json`.
+  → otwiera. Foldery zapisują się w `config/pack-tree.json`, ich stan w `config/pack-tree-expanded.json`.
 - **Folder z paczką, którą właśnie włączono, wyłączono albo przesunięto, otwiera się sam**, a przy
   wyszukiwaniu otwarte są foldery z pasującymi paczkami.
 

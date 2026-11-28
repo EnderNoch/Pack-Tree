@@ -14,7 +14,7 @@ public final class PackGrouping {
 	}
 
 	/** One row of the tree: a single pack ({@code folder == null}) or a folder of packs in their real order. */
-	public record Node(String folder, List<PackSelectionModel.Entry> packs) {
+	public record Node(String folder, boolean fromRule, List<PackSelectionModel.Entry> packs) {
 	}
 
 	private record Key(String id, String ruleName) {
@@ -39,10 +39,10 @@ public final class PackGrouping {
 			List<PackSelectionModel.Entry> run = entries.subList(i, end);
 			if (key != null && run.size() >= minSize) {
 				String name = key.ruleName() != null ? key.ruleName() : autoName(run);
-				nodes.add(new Node(name, List.copyOf(run)));
+				nodes.add(new Node(name, key.ruleName() != null, List.copyOf(run)));
 			} else {
 				for (PackSelectionModel.Entry entry : run) {
-					nodes.add(new Node(null, List.of(entry)));
+					nodes.add(new Node(null, false, List.of(entry)));
 				}
 			}
 			i = end;
@@ -60,7 +60,7 @@ public final class PackGrouping {
 		String id = entry.getId();
 		String fileName = id.substring(id.lastIndexOf('/') + 1);
 		for (PackTreeConfig.CompiledGroup rule : rules) {
-			if (rule.matches(title) || rule.matches(fileName)) {
+			if (rule.matches(id) || rule.matches(title) || rule.matches(fileName)) {
 				return new Key("rule:" + PackTreeConfig.lower(rule.name()), rule.name());
 			}
 		}
@@ -83,7 +83,7 @@ public final class PackGrouping {
 	}
 
 	/** The longest beginning all names share, without separators left hanging at its end. */
-	private static String autoName(List<PackSelectionModel.Entry> run) {
+	public static String autoName(List<PackSelectionModel.Entry> run) {
 		String first = title(run.get(0));
 		int length = first.length();
 		for (int i = 1; i < run.size(); i++) {
