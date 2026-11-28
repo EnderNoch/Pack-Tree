@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "קבוצה חדשה",
+	"pack-tree.expand_all": "הרחב הכל",
+	"pack-tree.collapse_all": "כווץ הכל",
+	"pack-tree.confirm": "צור קבוצה",
+	"pack-tree.confirm.count": "צור קבוצה (%s)",
+	"pack-tree.ungroup": "הסר קבוצה",
+	"pack-tree.name.label": "שם הקבוצה",
+	"pack-tree.narration.open": "קבוצה %s, %s חבילות, מורחבת",
+	"pack-tree.narration.closed": "קבוצה %s, %s חבילות, מכווצת",
+	"pack-tree.edit_groups": "ערוך קבוצות",
+	"pack-tree.rename": "שנה שם קבוצה"
+}

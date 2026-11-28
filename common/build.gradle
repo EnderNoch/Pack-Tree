@@ -1,0 +1,49 @@
+// Shared code: all screens, the config and the mixins, compiled against vanilla Minecraft (Mojang names).
+// It is not a mod on its own; every loader module compiles these sources into its jar.
+plugins {
+	id 'multiloader-common'
+	id 'net.neoforged.moddev'
+}
+
+neoForge {
+	neoFormVersion = neo_form_version
+}
+
+dependencies {
+	// Fabric Loader, NeoForge and Forge all ship Mixin at runtime; this is only for compiling.
+	compileOnly 'net.fabricmc:sponge-mixin:0.17.3+mixin.0.8.7'
+}
+
+configurations {
+	commonJava {
+		canBeResolved = false
+		canBeConsumed = true
+	}
+	commonResources {
+		canBeResolved = false
+		canBeConsumed = true
+	}
+}
+
+artifacts {
+	commonJava sourceSets.main.java.sourceDirectories.singleFile
+	commonResources sourceSets.main.resources.sourceDirectories.singleFile
+}
+
+def loaderAttribute = Attribute.of('io.github.mcgradleconventions.loader', String)
+['apiElements', 'runtimeElements'].each { variant ->
+	configurations.named(variant) {
+		attributes {
+			attribute(loaderAttribute, 'common')
+		}
+	}
+}
+sourceSets.configureEach {
+	[it.compileClasspathConfigurationName, it.runtimeClasspathConfigurationName].each { variant ->
+		configurations.named(variant) {
+			attributes {
+				attribute(loaderAttribute, 'common')
+			}
+		}
+	}
+}

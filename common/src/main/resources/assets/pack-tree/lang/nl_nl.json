@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Nieuwe groep",
+	"pack-tree.expand_all": "Alles uitklappen",
+	"pack-tree.collapse_all": "Alles inklappen",
+	"pack-tree.confirm": "Groep creëren",
+	"pack-tree.confirm.count": "Groep creëren (%s)",
+	"pack-tree.ungroup": "Groep verwijderen",
+	"pack-tree.name.label": "Groepsnaam",
+	"pack-tree.narration.open": "Groep %s, %s pakketten, uitgeklapt",
+	"pack-tree.narration.closed": "Groep %s, %s pakketten, ingeklapt",
+	"pack-tree.edit_groups": "Groepen bewerken",
+	"pack-tree.rename": "Groep hernoemen"
+}

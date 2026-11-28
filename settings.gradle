@@ -1,11 +1,34 @@
 pluginManagement {
 	repositories {
-		maven {
-			name = 'Fabric'
-			url = 'https://maven.fabricmc.net/'
-		}
-		mavenCentral()
 		gradlePluginPortal()
+		mavenCentral()
+		exclusiveContent {
+			forRepository {
+				maven {
+					name = 'Fabric'
+					url = 'https://maven.fabricmc.net/'
+				}
+			}
+			filter {
+				includeGroupAndSubgroups('net.fabricmc')
+			}
+		}
+		exclusiveContent {
+			forRepository {
+				maven {
+					name = 'MinecraftForge'
+					url = 'https://maven.minecraftforge.net/'
+				}
+			}
+			filter {
+				includeGroupAndSubgroups('net.minecraftforge')
+			}
+		}
+	}
+	plugins {
+		id 'net.fabricmc.fabric-loom' version providers.gradleProperty('loom_version').get()
+		id 'net.neoforged.moddev' version providers.gradleProperty('moddev_version').get()
+		id 'net.minecraftforge.gradle' version providers.gradleProperty('forgegradle_version').get()
 	}
 }
 
@@ -13,4 +36,6 @@ plugins {
 	id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
 }
 
-rootProject.name = "pack-tree"
+rootProject.name = 'pack-tree'
+includeBuild('build-logic')
+include('common', 'fabric', 'neoforge', 'forge')

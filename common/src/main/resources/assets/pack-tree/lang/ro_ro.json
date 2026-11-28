@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Grup nou",
+	"pack-tree.expand_all": "Extinde tot",
+	"pack-tree.collapse_all": "Restrânge tot",
+	"pack-tree.confirm": "Creează grupul",
+	"pack-tree.confirm.count": "Creează grupul (%s)",
+	"pack-tree.ungroup": "Elimină grupul",
+	"pack-tree.name.label": "Numele grupului",
+	"pack-tree.narration.open": "Grupul %s, %s pachete, extins",
+	"pack-tree.narration.closed": "Grupul %s, %s pachete, restrâns",
+	"pack-tree.edit_groups": "Editează grupurile",
+	"pack-tree.rename": "Redenumește grupul"
+}

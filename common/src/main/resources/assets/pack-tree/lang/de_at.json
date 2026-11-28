@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Neue Gruppe",
+	"pack-tree.expand_all": "Alle ausklappen",
+	"pack-tree.collapse_all": "Alle einklappen",
+	"pack-tree.confirm": "Gruppe erzeugen",
+	"pack-tree.confirm.count": "Gruppe erzeugen (%s)",
+	"pack-tree.ungroup": "Gruppe entfernen",
+	"pack-tree.name.label": "Name der Gruppe",
+	"pack-tree.narration.open": "Gruppe %s, %s Pakete, ausgeklappt",
+	"pack-tree.narration.closed": "Gruppe %s, %s Pakete, eingeklappt",
+	"pack-tree.edit_groups": "Gruppen bearbeiten",
+	"pack-tree.rename": "Gruppe umbenennen"
+}

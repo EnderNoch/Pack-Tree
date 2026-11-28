@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Νέα ομάδα",
+	"pack-tree.expand_all": "Ανάπτυξη όλων",
+	"pack-tree.collapse_all": "Σύμπτυξη όλων",
+	"pack-tree.confirm": "Δημιουργία ομάδας",
+	"pack-tree.confirm.count": "Δημιουργία ομάδας (%s)",
+	"pack-tree.ungroup": "Αφαίρεση ομάδας",
+	"pack-tree.name.label": "Όνομα ομάδας",
+	"pack-tree.narration.open": "Ομάδα %s, πακέτα: %s, ανεπτυγμένη",
+	"pack-tree.narration.closed": "Ομάδα %s, πακέτα: %s, συμπτυγμένη",
+	"pack-tree.edit_groups": "Επεξεργασία ομάδων",
+	"pack-tree.rename": "Μετονομασία ομάδας"
+}

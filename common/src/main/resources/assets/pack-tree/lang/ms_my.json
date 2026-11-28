@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Kumpulan Baharu",
+	"pack-tree.expand_all": "Kembangkan Semua",
+	"pack-tree.collapse_all": "Runtuhkan Semua",
+	"pack-tree.confirm": "Cipta Kumpulan",
+	"pack-tree.confirm.count": "Cipta Kumpulan (%s)",
+	"pack-tree.ungroup": "Buang Kumpulan",
+	"pack-tree.name.label": "Nama Kumpulan",
+	"pack-tree.narration.open": "Kumpulan %s, %s pek, dikembangkan",
+	"pack-tree.narration.closed": "Kumpulan %s, %s pek, diruntuhkan",
+	"pack-tree.edit_groups": "Sunting Kumpulan",
+	"pack-tree.rename": "Namakan Semula Kumpulan"
+}

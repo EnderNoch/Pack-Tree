@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Grup nou",
+	"pack-tree.expand_all": "Desplega-ho tot",
+	"pack-tree.collapse_all": "Plega-ho tot",
+	"pack-tree.confirm": "Crea el grup",
+	"pack-tree.confirm.count": "Crea el grup (%s)",
+	"pack-tree.ungroup": "Elimina el grup",
+	"pack-tree.name.label": "Nom del grup",
+	"pack-tree.narration.open": "Grup %s, %s paquets, desplegat",
+	"pack-tree.narration.closed": "Grup %s, %s paquets, plegat",
+	"pack-tree.edit_groups": "Edita els grups",
+	"pack-tree.rename": "Canvia el nom del grup"
+}

@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Uusi ryhmä",
+	"pack-tree.expand_all": "Laajenna kaikki",
+	"pack-tree.collapse_all": "Kutista kaikki",
+	"pack-tree.confirm": "Luo ryhmä",
+	"pack-tree.confirm.count": "Luo ryhmä (%s)",
+	"pack-tree.ungroup": "Poista ryhmä",
+	"pack-tree.name.label": "Ryhmän nimi",
+	"pack-tree.narration.open": "Ryhmä %s, %s pakettia, laajennettu",
+	"pack-tree.narration.closed": "Ryhmä %s, %s pakettia, kutistettu",
+	"pack-tree.edit_groups": "Muokkaa ryhmiä",
+	"pack-tree.rename": "Nimeä ryhmä uudelleen"
+}

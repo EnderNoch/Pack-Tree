@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Nova grupo",
+	"pack-tree.expand_all": "Malfaldi ĉiujn",
+	"pack-tree.collapse_all": "Faldi ĉiujn",
+	"pack-tree.confirm": "Krei grupon",
+	"pack-tree.confirm.count": "Krei grupon (%s)",
+	"pack-tree.ungroup": "Forigi grupon",
+	"pack-tree.name.label": "Nomo de grupo",
+	"pack-tree.narration.open": "Grupo %s, %s pakoj, malfaldita",
+	"pack-tree.narration.closed": "Grupo %s, %s pakoj, faldita",
+	"pack-tree.edit_groups": "Redakti grupojn",
+	"pack-tree.rename": "Renomi grupon"
+}

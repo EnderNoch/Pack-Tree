@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "新增群組",
+	"pack-tree.expand_all": "全部展開",
+	"pack-tree.collapse_all": "全部收合",
+	"pack-tree.confirm": "建立群組",
+	"pack-tree.confirm.count": "建立群組（%s）",
+	"pack-tree.ungroup": "移除群組",
+	"pack-tree.name.label": "群組名稱",
+	"pack-tree.narration.open": "群組 %s，%s 個包，已展開",
+	"pack-tree.narration.closed": "群組 %s，%s 個包，已收合",
+	"pack-tree.edit_groups": "編輯群組",
+	"pack-tree.rename": "重新命名群組"
+}

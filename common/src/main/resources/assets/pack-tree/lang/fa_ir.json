@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "گروه جدید",
+	"pack-tree.expand_all": "باز کردن همه",
+	"pack-tree.collapse_all": "بستن همه",
+	"pack-tree.confirm": "ساخت گروه",
+	"pack-tree.confirm.count": "ساخت گروه (%s)",
+	"pack-tree.ungroup": "حذف گروه",
+	"pack-tree.name.label": "نام گروه",
+	"pack-tree.narration.open": "گروه %s، %s بسته، باز",
+	"pack-tree.narration.closed": "گروه %s، %s بسته، بسته",
+	"pack-tree.edit_groups": "ویرایش گروه‌ها",
+	"pack-tree.rename": "تغییر نام گروه"
+}

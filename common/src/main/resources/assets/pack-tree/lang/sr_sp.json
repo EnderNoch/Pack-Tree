@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Нова група",
+	"pack-tree.expand_all": "Прошири све",
+	"pack-tree.collapse_all": "Скупи све",
+	"pack-tree.confirm": "Направи групу",
+	"pack-tree.confirm.count": "Направи групу (%s)",
+	"pack-tree.ungroup": "Уклони групу",
+	"pack-tree.name.label": "Име групе",
+	"pack-tree.narration.open": "Група %s, пакета: %s, проширена",
+	"pack-tree.narration.closed": "Група %s, пакета: %s, скупљена",
+	"pack-tree.edit_groups": "Уреди групе",
+	"pack-tree.rename": "Преименуј групу"
+}

@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Новая група",
+	"pack-tree.expand_all": "Разгарнуць усё",
+	"pack-tree.collapse_all": "Згарнуць усё",
+	"pack-tree.confirm": "Стварыць групу",
+	"pack-tree.confirm.count": "Стварыць групу (%s)",
+	"pack-tree.ungroup": "Выдаліць групу",
+	"pack-tree.name.label": "Назва групы",
+	"pack-tree.narration.open": "Група %s, набораў: %s, разгорнута",
+	"pack-tree.narration.closed": "Група %s, набораў: %s, згорнута",
+	"pack-tree.edit_groups": "Рэдагаваць групы",
+	"pack-tree.rename": "Перайменаваць групу"
+}

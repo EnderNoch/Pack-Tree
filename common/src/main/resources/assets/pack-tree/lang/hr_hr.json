@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Nova grupa",
+	"pack-tree.expand_all": "Proširi sve",
+	"pack-tree.collapse_all": "Sažmi sve",
+	"pack-tree.confirm": "Stvori grupu",
+	"pack-tree.confirm.count": "Stvori grupu (%s)",
+	"pack-tree.ungroup": "Ukloni grupu",
+	"pack-tree.name.label": "Naziv grupe",
+	"pack-tree.narration.open": "Grupa %s, paketa: %s, proširena",
+	"pack-tree.narration.closed": "Grupa %s, paketa: %s, sažeta",
+	"pack-tree.edit_groups": "Uredi grupe",
+	"pack-tree.rename": "Preimenuj grupu"
+}

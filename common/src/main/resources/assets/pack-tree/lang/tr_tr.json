@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Yeni Grup",
+	"pack-tree.expand_all": "Tümünü Genişlet",
+	"pack-tree.collapse_all": "Tümünü Daralt",
+	"pack-tree.confirm": "Grup Oluştur",
+	"pack-tree.confirm.count": "Grup Oluştur (%s)",
+	"pack-tree.ungroup": "Grubu Kaldır",
+	"pack-tree.name.label": "Grup Adı",
+	"pack-tree.narration.open": "Grup %s, %s paket, genişletilmiş",
+	"pack-tree.narration.closed": "Grup %s, %s paket, daraltılmış",
+	"pack-tree.edit_groups": "Grupları Düzenle",
+	"pack-tree.rename": "Grubu Yeniden Adlandır"
+}

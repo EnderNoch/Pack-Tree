@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "กลุ่มใหม่",
+	"pack-tree.expand_all": "ขยายทั้งหมด",
+	"pack-tree.collapse_all": "ยุบทั้งหมด",
+	"pack-tree.confirm": "สร้างกลุ่ม",
+	"pack-tree.confirm.count": "สร้างกลุ่ม (%s)",
+	"pack-tree.ungroup": "ลบกลุ่ม",
+	"pack-tree.name.label": "ชื่อกลุ่ม",
+	"pack-tree.narration.open": "กลุ่ม %s, %s แพ็ก, ขยายอยู่",
+	"pack-tree.narration.closed": "กลุ่ม %s, %s แพ็ก, ยุบอยู่",
+	"pack-tree.edit_groups": "แก้ไขกลุ่ม",
+	"pack-tree.rename": "เปลี่ยนชื่อกลุ่ม"
+}

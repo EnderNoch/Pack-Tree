@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Nová skupina",
+	"pack-tree.expand_all": "Rozbalit vše",
+	"pack-tree.collapse_all": "Sbalit vše",
+	"pack-tree.confirm": "Vytvořit skupinu",
+	"pack-tree.confirm.count": "Vytvořit skupinu (%s)",
+	"pack-tree.ungroup": "Odebrat skupinu",
+	"pack-tree.name.label": "Název skupiny",
+	"pack-tree.narration.open": "Skupina %s, balíčky: %s, rozbalená",
+	"pack-tree.narration.closed": "Skupina %s, balíčky: %s, sbalená",
+	"pack-tree.edit_groups": "Upravit skupiny",
+	"pack-tree.rename": "Přejmenovat skupinu"
+}

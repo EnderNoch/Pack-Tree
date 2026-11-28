@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "नया समूह",
+	"pack-tree.expand_all": "सभी फैलाएँ",
+	"pack-tree.collapse_all": "सभी समेटें",
+	"pack-tree.confirm": "समूह बनाएँ",
+	"pack-tree.confirm.count": "समूह बनाएँ (%s)",
+	"pack-tree.ungroup": "समूह हटाएँ",
+	"pack-tree.name.label": "समूह का नाम",
+	"pack-tree.narration.open": "समूह %s, %s पैक, फैला हुआ",
+	"pack-tree.narration.closed": "समूह %s, %s पैक, समेटा हुआ",
+	"pack-tree.edit_groups": "समूह संपादित करें",
+	"pack-tree.rename": "समूह का नाम बदलें"
+}

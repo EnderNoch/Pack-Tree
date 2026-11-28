@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Nhóm mới",
+	"pack-tree.expand_all": "Mở rộng tất cả",
+	"pack-tree.collapse_all": "Thu gọn tất cả",
+	"pack-tree.confirm": "Tạo nhóm",
+	"pack-tree.confirm.count": "Tạo nhóm (%s)",
+	"pack-tree.ungroup": "Xóa nhóm",
+	"pack-tree.name.label": "Tên nhóm",
+	"pack-tree.narration.open": "Nhóm %s, %s gói, đã mở rộng",
+	"pack-tree.narration.closed": "Nhóm %s, %s gói, đã thu gọn",
+	"pack-tree.edit_groups": "Chỉnh sửa nhóm",
+	"pack-tree.rename": "Đổi tên nhóm"
+}

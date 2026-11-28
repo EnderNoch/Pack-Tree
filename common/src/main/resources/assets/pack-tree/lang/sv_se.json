@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Ny grupp",
+	"pack-tree.expand_all": "Fäll ut alla",
+	"pack-tree.collapse_all": "Fäll ihop alla",
+	"pack-tree.confirm": "Skapa grupp",
+	"pack-tree.confirm.count": "Skapa grupp (%s)",
+	"pack-tree.ungroup": "Ta bort grupp",
+	"pack-tree.name.label": "Namn på grupp",
+	"pack-tree.narration.open": "Grupp %s, %s paket, utfälld",
+	"pack-tree.narration.closed": "Grupp %s, %s paket, ihopfälld",
+	"pack-tree.edit_groups": "Redigera grupper",
+	"pack-tree.rename": "Byt namn på grupp"
+}

@@ -1,0 +1,30 @@
+modLoader = "javafml"
+loaderVersion = "[66,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/EnderNoch/Pack-Tree/issues"
+# Client-side only: a server does not need it, and a client with it can join a server without it.
+clientSideOnly = true
+
+[[mods]]
+# Forge mod ids may not contain "-", so the id here is pack_tree; the assets stay under pack-tree.
+modId = "pack_tree"
+version = "${version}"
+displayName = "Pack Tree"
+displayURL = "https://github.com/EnderNoch/Pack-Tree"
+logoFile = "assets/pack-tree/icon.png"
+authors = "EnderNoch"
+description = '''${description}'''
+
+[[dependencies.pack_tree]]
+modId = "forge"
+mandatory = true
+versionRange = "[${forge_version},)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.pack_tree]]
+modId = "minecraft"
+mandatory = true
+versionRange = "${minecraft_version_range}"
+ordering = "NONE"
+side = "CLIENT"

@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Uus rühm",
+	"pack-tree.expand_all": "Laienda kõik",
+	"pack-tree.collapse_all": "Ahenda kõik",
+	"pack-tree.confirm": "Loo rühm",
+	"pack-tree.confirm.count": "Loo rühm (%s)",
+	"pack-tree.ungroup": "Eemalda rühm",
+	"pack-tree.name.label": "Rühma nimi",
+	"pack-tree.narration.open": "Rühm %s, pakke: %s, laiendatud",
+	"pack-tree.narration.closed": "Rühm %s, pakke: %s, ahendatud",
+	"pack-tree.edit_groups": "Muuda rühmi",
+	"pack-tree.rename": "Nimeta rühm ümber"
+}

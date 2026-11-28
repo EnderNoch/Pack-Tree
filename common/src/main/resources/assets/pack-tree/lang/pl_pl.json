@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Nowa grupa",
+	"pack-tree.expand_all": "Rozwiń wszystkie",
+	"pack-tree.collapse_all": "Zwiń wszystkie",
+	"pack-tree.confirm": "Stwórz grupę",
+	"pack-tree.confirm.count": "Stwórz grupę (%s)",
+	"pack-tree.ungroup": "Usuń grupę",
+	"pack-tree.name.label": "Nazwa grupy",
+	"pack-tree.narration.open": "Grupa %s, paczki: %s, rozwinięta",
+	"pack-tree.narration.closed": "Grupa %s, paczki: %s, zwinięta",
+	"pack-tree.edit_groups": "Edytuj grupy",
+	"pack-tree.rename": "Zmień nazwę grupy"
+}

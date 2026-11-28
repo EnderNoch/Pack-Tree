@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "مجموعة جديدة",
+	"pack-tree.expand_all": "توسيع الكل",
+	"pack-tree.collapse_all": "طي الكل",
+	"pack-tree.confirm": "إنشاء مجموعة",
+	"pack-tree.confirm.count": "إنشاء مجموعة (%s)",
+	"pack-tree.ungroup": "إزالة المجموعة",
+	"pack-tree.name.label": "اسم المجموعة",
+	"pack-tree.narration.open": "المجموعة %s، %s حزم، موسعة",
+	"pack-tree.narration.closed": "المجموعة %s، %s حزم، مطوية",
+	"pack-tree.edit_groups": "تعديل المجموعات",
+	"pack-tree.rename": "إعادة تسمية المجموعة"
+}

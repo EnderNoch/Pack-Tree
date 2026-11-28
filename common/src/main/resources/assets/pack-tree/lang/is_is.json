@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Nýr hópur",
+	"pack-tree.expand_all": "Fella allt út",
+	"pack-tree.collapse_all": "Fella allt saman",
+	"pack-tree.confirm": "Búa til hóp",
+	"pack-tree.confirm.count": "Búa til hóp (%s)",
+	"pack-tree.ungroup": "Fjarlægja hóp",
+	"pack-tree.name.label": "Heiti hóps",
+	"pack-tree.narration.open": "Hópur %s, %s pakkar, útfelldur",
+	"pack-tree.narration.closed": "Hópur %s, %s pakkar, samanfelldur",
+	"pack-tree.edit_groups": "Breyta hópum",
+	"pack-tree.rename": "Endurnefna hóp"
+}

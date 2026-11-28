@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Ny gruppe",
+	"pack-tree.expand_all": "Fold alle ud",
+	"pack-tree.collapse_all": "Fold alle sammen",
+	"pack-tree.confirm": "Opret gruppe",
+	"pack-tree.confirm.count": "Opret gruppe (%s)",
+	"pack-tree.ungroup": "Fjern gruppe",
+	"pack-tree.name.label": "Gruppenavn",
+	"pack-tree.narration.open": "Gruppe %s, %s pakker, foldet ud",
+	"pack-tree.narration.closed": "Gruppe %s, %s pakker, foldet sammen",
+	"pack-tree.edit_groups": "Rediger grupper",
+	"pack-tree.rename": "Omdøb gruppe"
+}

@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Nauja grupė",
+	"pack-tree.expand_all": "Išskleisti viską",
+	"pack-tree.collapse_all": "Suskleisti viską",
+	"pack-tree.confirm": "Sukurti grupę",
+	"pack-tree.confirm.count": "Sukurti grupę (%s)",
+	"pack-tree.ungroup": "Pašalinti grupę",
+	"pack-tree.name.label": "Grupės pavadinimas",
+	"pack-tree.narration.open": "Grupė %s, paketų: %s, išskleista",
+	"pack-tree.narration.closed": "Grupė %s, paketų: %s, suskleista",
+	"pack-tree.edit_groups": "Redaguoti grupes",
+	"pack-tree.rename": "Pervadinti grupę"
+}

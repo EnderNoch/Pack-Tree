@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Grup Baru",
+	"pack-tree.expand_all": "Bentangkan Semua",
+	"pack-tree.collapse_all": "Ciutkan Semua",
+	"pack-tree.confirm": "Buat Grup",
+	"pack-tree.confirm.count": "Buat Grup (%s)",
+	"pack-tree.ungroup": "Hapus Grup",
+	"pack-tree.name.label": "Nama Grup",
+	"pack-tree.narration.open": "Grup %s, %s paket, dibentangkan",
+	"pack-tree.narration.closed": "Grup %s, %s paket, diciutkan",
+	"pack-tree.edit_groups": "Edit Grup",
+	"pack-tree.rename": "Ganti Nama Grup"
+}

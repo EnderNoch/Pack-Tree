@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Nuwe groep",
+	"pack-tree.expand_all": "Vou alles oop",
+	"pack-tree.collapse_all": "Vou alles toe",
+	"pack-tree.confirm": "Skep groep",
+	"pack-tree.confirm.count": "Skep groep (%s)",
+	"pack-tree.ungroup": "Verwyder groep",
+	"pack-tree.name.label": "Groepnaam",
+	"pack-tree.narration.open": "Groep %s, %s pakke, oopgevou",
+	"pack-tree.narration.closed": "Groep %s, %s pakke, toegevou",
+	"pack-tree.edit_groups": "Wysig groepe",
+	"pack-tree.rename": "Hernoem groep"
+}

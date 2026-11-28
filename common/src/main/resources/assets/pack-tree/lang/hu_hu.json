@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Új csoport",
+	"pack-tree.expand_all": "Összes kibontása",
+	"pack-tree.collapse_all": "Összes összecsukása",
+	"pack-tree.confirm": "Csoport létrehozása",
+	"pack-tree.confirm.count": "Csoport létrehozása (%s)",
+	"pack-tree.ungroup": "Csoport eltávolítása",
+	"pack-tree.name.label": "Csoport neve",
+	"pack-tree.narration.open": "%s csoport, %s csomag, kibontva",
+	"pack-tree.narration.closed": "%s csoport, %s csomag, összecsukva",
+	"pack-tree.edit_groups": "Csoportok szerkesztése",
+	"pack-tree.rename": "Csoport átnevezése"
+}

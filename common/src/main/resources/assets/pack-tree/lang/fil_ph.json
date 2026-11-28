@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Bagong Grupo",
+	"pack-tree.expand_all": "Palawakin Lahat",
+	"pack-tree.collapse_all": "Itiklop Lahat",
+	"pack-tree.confirm": "Gumawa ng Grupo",
+	"pack-tree.confirm.count": "Gumawa ng Grupo (%s)",
+	"pack-tree.ungroup": "Alisin ang Grupo",
+	"pack-tree.name.label": "Pangalan ng Grupo",
+	"pack-tree.narration.open": "Grupo %s, %s pack, nakabukas",
+	"pack-tree.narration.closed": "Grupo %s, %s pack, nakatiklop",
+	"pack-tree.edit_groups": "I-edit ang mga Grupo",
+	"pack-tree.rename": "Palitan ang Pangalan ng Grupo"
+}

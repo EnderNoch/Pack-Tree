@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "新建分组",
+	"pack-tree.expand_all": "全部展开",
+	"pack-tree.collapse_all": "全部折叠",
+	"pack-tree.confirm": "创建分组",
+	"pack-tree.confirm.count": "创建分组（%s）",
+	"pack-tree.ungroup": "移除分组",
+	"pack-tree.name.label": "分组名称",
+	"pack-tree.narration.open": "分组 %s，%s 个包，已展开",
+	"pack-tree.narration.closed": "分组 %s，%s 个包，已折叠",
+	"pack-tree.edit_groups": "编辑分组",
+	"pack-tree.rename": "重命名分组"
+}

@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "새 그룹",
+	"pack-tree.expand_all": "모두 펼치기",
+	"pack-tree.collapse_all": "모두 접기",
+	"pack-tree.confirm": "그룹 생성",
+	"pack-tree.confirm.count": "그룹 생성 (%s)",
+	"pack-tree.ungroup": "그룹 제거",
+	"pack-tree.name.label": "그룹 이름",
+	"pack-tree.narration.open": "그룹 %s, 팩 %s개, 펼쳐짐",
+	"pack-tree.narration.closed": "그룹 %s, 팩 %s개, 접힘",
+	"pack-tree.edit_groups": "그룹 편집",
+	"pack-tree.rename": "그룹 이름 변경"
+}

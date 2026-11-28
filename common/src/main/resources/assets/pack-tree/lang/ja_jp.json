@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "新しいグループ",
+	"pack-tree.expand_all": "すべて展開",
+	"pack-tree.collapse_all": "すべて折りたたむ",
+	"pack-tree.confirm": "グループを作成",
+	"pack-tree.confirm.count": "グループを作成 (%s)",
+	"pack-tree.ungroup": "グループを削除",
+	"pack-tree.name.label": "グループ名",
+	"pack-tree.narration.open": "グループ %s、%s 個のパック、展開",
+	"pack-tree.narration.closed": "グループ %s、%s 個のパック、折りたたみ",
+	"pack-tree.edit_groups": "グループを編集",
+	"pack-tree.rename": "グループ名を変更"
+}

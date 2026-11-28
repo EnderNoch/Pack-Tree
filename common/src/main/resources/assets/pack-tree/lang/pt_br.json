@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Novo grupo",
+	"pack-tree.expand_all": "Expandir tudo",
+	"pack-tree.collapse_all": "Recolher tudo",
+	"pack-tree.confirm": "Criar grupo",
+	"pack-tree.confirm.count": "Criar grupo (%s)",
+	"pack-tree.ungroup": "Remover grupo",
+	"pack-tree.name.label": "Nome do grupo",
+	"pack-tree.narration.open": "Grupo %s, %s pacotes, expandido",
+	"pack-tree.narration.closed": "Grupo %s, %s pacotes, recolhido",
+	"pack-tree.edit_groups": "Editar grupos",
+	"pack-tree.rename": "Renomear grupo"
+}

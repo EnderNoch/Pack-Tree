@@ -1,0 +1,13 @@
+{
+	"pack-tree.new_group": "Jauna grupa",
+	"pack-tree.expand_all": "Izvērst visu",
+	"pack-tree.collapse_all": "Sakļaut visu",
+	"pack-tree.confirm": "Izveidot grupu",
+	"pack-tree.confirm.count": "Izveidot grupu (%s)",
+	"pack-tree.ungroup": "Noņemt grupu",
+	"pack-tree.name.label": "Grupas nosaukums",
+	"pack-tree.narration.open": "Grupa %s, pakas: %s, izvērsta",
+	"pack-tree.narration.closed": "Grupa %s, pakas: %s, sakļauta",
+	"pack-tree.edit_groups": "Rediģēt grupas",
+	"pack-tree.rename": "Pārdēvēt grupu"
+}

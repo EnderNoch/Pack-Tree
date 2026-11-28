@@ -1,0 +1,95 @@
+// A loader module: compiles the common module's sources and resources into its own jar, next to its
+// own platform class and metadata, so every loader gets one self-contained jar.
+plugins {
+	id 'multiloader-common'
+	id 'com.modrinth.minotaur'
+}
+
+configurations {
+	commonJava {
+		canBeResolved = true
+	}
+	commonResources {
+		canBeResolved = true
+	}
+}
+
+dependencies {
+	compileOnly(project(':common')) {
+		attributes {
+			attribute(Attribute.of('io.github.mcgradleconventions.loader', String), 'common')
+		}
+	}
+	commonJava(project(path: ':common', configuration: 'commonJava'))
+	commonResources(project(path: ':common', configuration: 'commonResources'))
+}
+
+tasks.named('compileJava', JavaCompile) {
+	dependsOn(configurations.commonJava)
+	source(configurations.commonJava)
+}
+
+processResources {
+	dependsOn(configurations.commonResources)
+	from(configurations.commonResources)
+}
+
+// Upload: ./gradlew build modrinth  (set CHANGELOG=... for the version's changelog)
+// Uploads one Modrinth version per loader jar, numbered 1.0.0-fabric, 1.0.0-neoforge and so on.
+// The token comes from MODRINTH_TOKEN, or else from ~/.config/modrinth/token.
+// Add -PmodrinthDebug to print what would be sent without uploading anything.
+def modrinthLoaders = [fabric: ['fabric', 'quilt'], neoforge: ['neoforge'], forge: ['forge']][project.name]
+def modrinthVersion = "${project.version}-${project.name}"
+def modrinthToken = providers.environmentVariable("MODRINTH_TOKEN").orElse(providers.provider {
+	def file = new File(System.getProperty("user.home"), ".config/modrinth/token")
+	file.exists() ? file.text.trim() : null
+})
+
+modrinth {
+	token = modrinthToken
+	projectId = modrinth_project
+	versionNumber = modrinthVersion
+	versionName = "${project.version} for ${project.name.capitalize()} ${minecraft_version}"
+	versionType = "release"
+	uploadFile = tasks.named('jar')
+	gameVersions = [minecraft_version]
+	loaders = modrinthLoaders
+	changelog = providers.environmentVariable("CHANGELOG").orElse("").get()
+	debugMode = providers.gradleProperty("modrinthDebug").isPresent()
+}
+
+tasks.named("modrinth") {
+	notCompatibleWithConfigurationCache("Minotaur reads the project while uploading")
+	finalizedBy("modrinthClientOnly")
+}
+
+// Minotaur cannot set a version's environment, so mark the uploaded version client-only through the API.
+tasks.register("modrinthClientOnly") {
+	notCompatibleWithConfigurationCache("talks to the Modrinth API")
+	def debug = providers.gradleProperty("modrinthDebug").isPresent()
+	def versionUrl = "https://api.modrinth.com/v2/project/${modrinth_project}/version/${modrinthVersion}"
+	def versionNumber = modrinthVersion
+	onlyIf { !debug }
+	doLast {
+		def client = java.net.http.HttpClient.newHttpClient()
+		def token = modrinthToken.get()
+		def lookup = client.send(
+			java.net.http.HttpRequest.newBuilder(URI.create(versionUrl)).header("Authorization", token).build(),
+			java.net.http.HttpResponse.BodyHandlers.ofString())
+		if (lookup.statusCode() != 200) {
+			throw new GradleException("Could not find version ${versionNumber} on Modrinth (HTTP ${lookup.statusCode()})")
+		}
+		def id = new groovy.json.JsonSlurper().parseText(lookup.body()).id
+		def patch = client.send(
+			java.net.http.HttpRequest.newBuilder(URI.create("https://api.modrinth.com/v3/version/${id}"))
+				.header("Authorization", token)
+				.header("Content-Type", "application/json")
+				.method("PATCH", java.net.http.HttpRequest.BodyPublishers.ofString('{"environment":"client_only"}'))
+				.build(),
+			java.net.http.HttpResponse.BodyHandlers.ofString())
+		if (patch.statusCode() != 204) {
+			throw new GradleException("Could not mark version ${versionNumber} client-only (HTTP ${patch.statusCode()}): ${patch.body()}")
+		}
+		logger.lifecycle("Marked version ${versionNumber} (${id}) as client-only on Modrinth")
+	}
+}

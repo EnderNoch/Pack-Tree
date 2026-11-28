@@ -1,0 +1,49 @@
+// Forge jar.
+plugins {
+	id 'multiloader-loader'
+	id 'net.minecraftforge.gradle'
+}
+
+repositories {
+	minecraft.mavenizer(it)
+	maven fg.forgeMaven
+	maven fg.minecraftLibsMaven
+	mavenCentral()
+}
+
+dependencies {
+	implementation minecraft.dependency("net.minecraftforge:forge:${minecraft_version}-${forge_version}")
+}
+
+processResources {
+	// Forge ships upstream Mixin 0.8.7, which knows compatibility levels only up to JAVA_21 and refuses
+	// a config that names JAVA_25. Its ASM reads Java 25 classes, so JAVA_21 is all this jar needs.
+	filesMatching('pack-tree.mixins.json') {
+		filter { it.replace('"JAVA_25"', '"JAVA_21"') }
+	}
+}
+
+jar {
+	manifest {
+		// Forge finds mixin configs through the jar manifest.
+		attributes['MixinConfigs'] = 'pack-tree.mixins.json'
+	}
+}
+
+def loaderAttribute = Attribute.of('io.github.mcgradleconventions.loader', String)
+['apiElements', 'runtimeElements'].each { variant ->
+	configurations.named(variant) {
+		attributes {
+			attribute(loaderAttribute, 'forge')
+		}
+	}
+}
+sourceSets.configureEach {
+	[it.compileClasspathConfigurationName, it.runtimeClasspathConfigurationName].each { variant ->
+		configurations.named(variant) {
+			attributes {
+				attribute(loaderAttribute, 'forge')
+			}
+		}
+	}
+}
