@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "گروه %s، %s بسته، باز",
 	"pack-tree.narration.closed": "گروه %s، %s بسته، بسته",
 	"pack-tree.edit_groups": "ویرایش گروه‌ها",
-	"pack-tree.rename": "تغییر نام گروه"
+	"pack-tree.rename": "تغییر نام گروه",
+	"pack-tree.options.icons": "نمادهای گروه",
+	"pack-tree.options.icons.stack": "پشته",
+	"pack-tree.options.icons.grid": "شبکه",
+	"pack-tree.options.icons.single": "اولین بسته",
+	"pack-tree.options.stack_icons": "نمادها در پشته",
+	"pack-tree.options.counter": "شمارنده",
+	"pack-tree.options.counter.both": "بسته‌ها و گروه‌ها",
+	"pack-tree.options.counter.packs": "بسته‌ها",
+	"pack-tree.options.count_depth": "شمارش بسته‌ها",
+	"pack-tree.options.count_depth.all": "همه سطح‌ها",
+	"pack-tree.options.count_depth.direct": "فقط مستقیم"
 }

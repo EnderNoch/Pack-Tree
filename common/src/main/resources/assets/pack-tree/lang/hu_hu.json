@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "%s csoport, %s csomag, kibontva",
 	"pack-tree.narration.closed": "%s csoport, %s csomag, összecsukva",
 	"pack-tree.edit_groups": "Csoportok szerkesztése",
-	"pack-tree.rename": "Csoport átnevezése"
+	"pack-tree.rename": "Csoport átnevezése",
+	"pack-tree.options.icons": "Csoportikonok",
+	"pack-tree.options.icons.stack": "Halom",
+	"pack-tree.options.icons.grid": "Rács",
+	"pack-tree.options.icons.single": "Első csomag",
+	"pack-tree.options.stack_icons": "Ikonok a halomban",
+	"pack-tree.options.counter": "Számláló",
+	"pack-tree.options.counter.both": "Csomagok és csoportok",
+	"pack-tree.options.counter.packs": "Csomagok",
+	"pack-tree.options.count_depth": "Csomagok számlálása",
+	"pack-tree.options.count_depth.all": "Minden szint",
+	"pack-tree.options.count_depth.direct": "Csak közvetlenül"
 }

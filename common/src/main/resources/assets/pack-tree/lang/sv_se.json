@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Grupp %s, %s paket, utfälld",
 	"pack-tree.narration.closed": "Grupp %s, %s paket, ihopfälld",
 	"pack-tree.edit_groups": "Redigera grupper",
-	"pack-tree.rename": "Byt namn på grupp"
+	"pack-tree.rename": "Byt namn på grupp",
+	"pack-tree.options.icons": "Gruppikoner",
+	"pack-tree.options.icons.stack": "Hög",
+	"pack-tree.options.icons.grid": "Rutnät",
+	"pack-tree.options.icons.single": "Första paketet",
+	"pack-tree.options.stack_icons": "Ikoner i högen",
+	"pack-tree.options.counter": "Räknare",
+	"pack-tree.options.counter.both": "Paket och grupper",
+	"pack-tree.options.counter.packs": "Paket",
+	"pack-tree.options.count_depth": "Räkna paket",
+	"pack-tree.options.count_depth.all": "Alla nivåer",
+	"pack-tree.options.count_depth.direct": "Bara direkt"
 }

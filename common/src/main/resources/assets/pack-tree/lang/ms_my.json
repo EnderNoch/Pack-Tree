@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Kumpulan %s, %s pek, dikembangkan",
 	"pack-tree.narration.closed": "Kumpulan %s, %s pek, diruntuhkan",
 	"pack-tree.edit_groups": "Sunting Kumpulan",
-	"pack-tree.rename": "Namakan Semula Kumpulan"
+	"pack-tree.rename": "Namakan Semula Kumpulan",
+	"pack-tree.options.icons": "Ikon Kumpulan",
+	"pack-tree.options.icons.stack": "Timbunan",
+	"pack-tree.options.icons.grid": "Grid",
+	"pack-tree.options.icons.single": "Pek Pertama",
+	"pack-tree.options.stack_icons": "Ikon dalam Timbunan",
+	"pack-tree.options.counter": "Pembilang",
+	"pack-tree.options.counter.both": "Pek dan Kumpulan",
+	"pack-tree.options.counter.packs": "Pek",
+	"pack-tree.options.count_depth": "Kira Pek",
+	"pack-tree.options.count_depth.all": "Semua Tahap",
+	"pack-tree.options.count_depth.direct": "Terus Sahaja"
 }

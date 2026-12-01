@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Skupina %s, paketov: %s, razširjena",
 	"pack-tree.narration.closed": "Skupina %s, paketov: %s, strnjena",
 	"pack-tree.edit_groups": "Uredi skupine",
-	"pack-tree.rename": "Preimenuj skupino"
+	"pack-tree.rename": "Preimenuj skupino",
+	"pack-tree.options.icons": "Ikone skupin",
+	"pack-tree.options.icons.stack": "Kup",
+	"pack-tree.options.icons.grid": "Mreža",
+	"pack-tree.options.icons.single": "Prvi paket",
+	"pack-tree.options.stack_icons": "Ikon na kupu",
+	"pack-tree.options.counter": "Števec",
+	"pack-tree.options.counter.both": "Paketi in skupine",
+	"pack-tree.options.counter.packs": "Paketi",
+	"pack-tree.options.count_depth": "Štetje paketov",
+	"pack-tree.options.count_depth.all": "Vse ravni",
+	"pack-tree.options.count_depth.direct": "Samo neposredno"
 }

@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Gruppe %s, %s Pakete, ausgeklappt",
 	"pack-tree.narration.closed": "Gruppe %s, %s Pakete, eingeklappt",
 	"pack-tree.edit_groups": "Gruppen bearbeiten",
-	"pack-tree.rename": "Gruppe umbenennen"
+	"pack-tree.rename": "Gruppe umbenennen",
+	"pack-tree.options.icons": "Gruppensymbole",
+	"pack-tree.options.icons.stack": "Stapel",
+	"pack-tree.options.icons.grid": "Raster",
+	"pack-tree.options.icons.single": "Erstes Paket",
+	"pack-tree.options.stack_icons": "Symbole im Stapel",
+	"pack-tree.options.counter": "Zähler",
+	"pack-tree.options.counter.both": "Pakete und Gruppen",
+	"pack-tree.options.counter.packs": "Pakete",
+	"pack-tree.options.count_depth": "Pakete zählen",
+	"pack-tree.options.count_depth.all": "Alle Ebenen",
+	"pack-tree.options.count_depth.direct": "Nur direkt"
 }

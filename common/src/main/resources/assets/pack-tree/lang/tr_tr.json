@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Grup %s, %s paket, genişletilmiş",
 	"pack-tree.narration.closed": "Grup %s, %s paket, daraltılmış",
 	"pack-tree.edit_groups": "Grupları Düzenle",
-	"pack-tree.rename": "Grubu Yeniden Adlandır"
+	"pack-tree.rename": "Grubu Yeniden Adlandır",
+	"pack-tree.options.icons": "Grup Simgeleri",
+	"pack-tree.options.icons.stack": "Yığın",
+	"pack-tree.options.icons.grid": "Izgara",
+	"pack-tree.options.icons.single": "İlk Paket",
+	"pack-tree.options.stack_icons": "Yığındaki Simgeler",
+	"pack-tree.options.counter": "Sayaç",
+	"pack-tree.options.counter.both": "Paketler ve Gruplar",
+	"pack-tree.options.counter.packs": "Paketler",
+	"pack-tree.options.count_depth": "Paketleri Say",
+	"pack-tree.options.count_depth.all": "Tüm Seviyeler",
+	"pack-tree.options.count_depth.direct": "Yalnızca Doğrudan"
 }

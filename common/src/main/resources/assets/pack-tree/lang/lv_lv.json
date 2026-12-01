@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Grupa %s, pakas: %s, izvērsta",
 	"pack-tree.narration.closed": "Grupa %s, pakas: %s, sakļauta",
 	"pack-tree.edit_groups": "Rediģēt grupas",
-	"pack-tree.rename": "Pārdēvēt grupu"
+	"pack-tree.rename": "Pārdēvēt grupu",
+	"pack-tree.options.icons": "Grupu ikonas",
+	"pack-tree.options.icons.stack": "Kaudze",
+	"pack-tree.options.icons.grid": "Režģis",
+	"pack-tree.options.icons.single": "Pirmā paka",
+	"pack-tree.options.stack_icons": "Ikonas kaudzē",
+	"pack-tree.options.counter": "Skaitītājs",
+	"pack-tree.options.counter.both": "Pakas un grupas",
+	"pack-tree.options.counter.packs": "Pakas",
+	"pack-tree.options.count_depth": "Skaitīt pakas",
+	"pack-tree.options.count_depth.all": "Visi līmeņi",
+	"pack-tree.options.count_depth.direct": "Tikai tieši"
 }

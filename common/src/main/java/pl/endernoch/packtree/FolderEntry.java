@@ -21,12 +21,16 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 	private static final int GRAY = 0xFF808080;
 	private static final int REMOVE_WIDTH = 14;
 	private static final int STACK_STEP = 10;
-	private static final int STACK_MAX = 3;
 	private static final int RENAME_WIDTH = 18;
 	/** The game's feather item stands for renaming. */
 	private static final Identifier RENAME_ICON = Identifier.withDefaultNamespace("textures/item/feather.png");
 	/** The feather is drawn about this many GUI pixels big (whole screen pixels per texel), near the size of the ×. */
 	private static final int RENAME_SIZE = 9;
+	/** The bundle item (the Edit Groups icon) marks the number of groups inside. */
+	private static final Identifier SUBGROUP_ICON = Identifier.withDefaultNamespace("textures/item/bundle.png");
+	private static final int SUBGROUP_ICON_AREA = 12;
+	/** Same size as the feather, so the bundle reads clearly next to the number. */
+	private static final int SUBGROUP_ICON_SIZE = 9;
 
 	private final TransferableSelectionList list;
 	private final String key;
@@ -38,10 +42,14 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 	private final int depth;
 	private final boolean[] continues;
 	private final boolean last;
+	/** Groups directly inside this one. */
+	private final int subgroups;
+	/** Packs directly in this group (not in groups inside it). */
+	private final int directPacks;
 
 	public FolderEntry(
 		TransferableSelectionList list, String key, String name, List<PackSelectionModel.Entry> packs,
-		boolean open, boolean fromRule, boolean editing, int depth, boolean[] continues, boolean last
+		boolean open, boolean fromRule, boolean editing, int depth, boolean[] continues, boolean last, int subgroups, int directPacks
 	) {
 		list.super();
 		this.list = list;
@@ -54,6 +62,8 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 		this.depth = depth;
 		this.continues = continues.clone();
 		this.last = last;
+		this.subgroups = subgroups;
+		this.directPacks = directPacks;
 	}
 
 	/** Left edge of this group's own content: groups inside groups move right one level each. */
@@ -109,11 +119,16 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 	private static final Identifier MOVE_DOWN = Identifier.withDefaultNamespace("server_list/move_down");
 	private static final Identifier MOVE_DOWN_HIGHLIGHTED = Identifier.withDefaultNamespace("server_list/move_down_highlighted");
 
-	private int stackCount() {
-		return Math.min(STACK_MAX, this.packs.size());
+	private static String iconStyle() {
+		return PackTreeConfig.settings().iconStyle;
 	}
 
-	/** Width of the icon stack: the front icon plus one step for each icon behind it. */
+	private int stackCount() {
+		int max = Math.max(2, Math.min(5, PackTreeConfig.settings().stackIcons));
+		return "stack".equals(iconStyle()) ? Math.min(max, this.packs.size()) : 1;
+	}
+
+	/** Width of the group icon: the front icon plus one step for each stacked icon behind it. */
 	private int stackWidth() {
 		return ICON + (this.stackCount() - 1) * STACK_STEP;
 	}
@@ -151,15 +166,27 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 			}
 		}
 
-		// A stack of the group's first packs (all levels, in order), up to three, the first in front. Each one behind
-		// sticks out STACK_STEP pixels to the right, so most of every icon shows.
+		// The group's icon, as chosen in the settings: a stack of its first packs (all levels, in order, the first in
+		// front, each one behind sticking out STACK_STEP pixels), a 2 x 2 grid, or the first pack only.
 		int iconX = this.iconX();
 		int iconY = this.iconY();
-		int iconCount = this.stackCount();
-		for (int i = iconCount - 1; i >= 0; i--) {
-			int x = iconX + i * STACK_STEP;
-			graphics.fill(x - 1, iconY - 1, x + ICON + 1, iconY + ICON + 1, 0xFF1A1A1A);
-			graphics.blit(RenderPipelines.GUI_TEXTURED, this.packs.get(i).getIconTexture(), x, iconY, 0.0F, 0.0F, ICON, ICON, 32, 32, 32, 32);
+		if ("grid".equals(iconStyle()) && this.packs.size() > 1) {
+			int shownIcons = Math.min(4, this.packs.size());
+			int half = ICON / 2;
+			for (int i = 0; i < shownIcons; i++) {
+				int x = iconX + (i % 2) * half;
+				int y = shownIcons == 2 ? iconY + half / 2 : iconY + (i / 2) * half;
+				graphics.blit(RenderPipelines.GUI_TEXTURED, this.packs.get(i).getIconTexture(), x, y, 0.0F, 0.0F, half, half, 32, 32, 32, 32);
+			}
+		} else {
+			int iconCount = this.stackCount();
+			for (int i = iconCount - 1; i >= 0; i--) {
+				int x = iconX + i * STACK_STEP;
+				if (iconCount > 1) {
+					graphics.fill(x - 1, iconY - 1, x + ICON + 1, iconY + ICON + 1, 0xFF1A1A1A);
+				}
+				graphics.blit(RenderPipelines.GUI_TEXTURED, this.packs.get(i).getIconTexture(), x, iconY, 0.0F, 0.0F, ICON, ICON, 32, 32, 32, 32);
+			}
 		}
 		if (!this.editing && this.fromRule && hovered) {
 			// The vanilla move arrows (server list sprites, at their own size), as on a pack's icon.
@@ -187,7 +214,9 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 				this.checkState(), this.overCheckbox(mouseX, mouseY));
 		}
 
-		String count = String.valueOf(this.packs.size());
+		PackTreeConfig.Settings settings = PackTreeConfig.settings();
+		String counter = settings.counter;
+		String count = "off".equals(counter) ? "" : String.valueOf(settings.countAllLevels ? this.packs.size() : this.directPacks);
 		int countX = right - 4 - font.width(count);
 		if (hovered && this.editing && this.fromRule) {
 			// While editing, a hovered group made by a rule shows × to remove it and the feather to rename it,
@@ -215,6 +244,16 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 			countX = renameX;
 		} else {
 			graphics.text(font, count, countX, middle - 4, GRAY, true);
+			if ("both".equals(counter) && this.subgroups > 0) {
+				// Groups inside: a small bundle (the Edit Groups icon) and their number, left of the pack count.
+				String groups = String.valueOf(this.subgroups);
+				int groupsX = countX - 8 - font.width(groups);
+				graphics.text(font, groups, groupsX, middle - 4, GRAY, true);
+				int bundleX = groupsX - 1 - SUBGROUP_ICON_AREA;
+				PackTreeIcons.texture(graphics, SUBGROUP_ICON, 16, bundleX, middle - SUBGROUP_ICON_AREA / 2,
+					SUBGROUP_ICON_AREA, SUBGROUP_ICON_SIZE);
+				countX = bundleX;
+			}
 		}
 
 		int textX = iconX + this.stackWidth() + 6;

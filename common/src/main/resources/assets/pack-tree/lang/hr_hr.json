@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Grupa %s, paketa: %s, proširena",
 	"pack-tree.narration.closed": "Grupa %s, paketa: %s, sažeta",
 	"pack-tree.edit_groups": "Uredi grupe",
-	"pack-tree.rename": "Preimenuj grupu"
+	"pack-tree.rename": "Preimenuj grupu",
+	"pack-tree.options.icons": "Ikone grupa",
+	"pack-tree.options.icons.stack": "Hrpa",
+	"pack-tree.options.icons.grid": "Mreža",
+	"pack-tree.options.icons.single": "Prvi paket",
+	"pack-tree.options.stack_icons": "Ikona u hrpi",
+	"pack-tree.options.counter": "Brojač",
+	"pack-tree.options.counter.both": "Paketi i grupe",
+	"pack-tree.options.counter.packs": "Paketi",
+	"pack-tree.options.count_depth": "Brojanje paketa",
+	"pack-tree.options.count_depth.all": "Sve razine",
+	"pack-tree.options.count_depth.direct": "Samo izravno"
 }

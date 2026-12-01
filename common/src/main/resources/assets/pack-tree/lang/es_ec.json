@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Grupo %s, %s paquetes, desplegado",
 	"pack-tree.narration.closed": "Grupo %s, %s paquetes, plegado",
 	"pack-tree.edit_groups": "Editar grupos",
-	"pack-tree.rename": "Renombrar grupo"
+	"pack-tree.rename": "Renombrar grupo",
+	"pack-tree.options.icons": "Iconos de grupos",
+	"pack-tree.options.icons.stack": "Pila",
+	"pack-tree.options.icons.grid": "Cuadrícula",
+	"pack-tree.options.icons.single": "Primer paquete",
+	"pack-tree.options.stack_icons": "Iconos en la pila",
+	"pack-tree.options.counter": "Contador",
+	"pack-tree.options.counter.both": "Paquetes y grupos",
+	"pack-tree.options.counter.packs": "Paquetes",
+	"pack-tree.options.count_depth": "Contar paquetes",
+	"pack-tree.options.count_depth.all": "Todos los niveles",
+	"pack-tree.options.count_depth.direct": "Solo directos"
 }

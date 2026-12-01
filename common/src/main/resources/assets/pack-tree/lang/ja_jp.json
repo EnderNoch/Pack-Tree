@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "グループ %s、%s 個のパック、展開",
 	"pack-tree.narration.closed": "グループ %s、%s 個のパック、折りたたみ",
 	"pack-tree.edit_groups": "グループを編集",
-	"pack-tree.rename": "グループ名を変更"
+	"pack-tree.rename": "グループ名を変更",
+	"pack-tree.options.icons": "グループのアイコン",
+	"pack-tree.options.icons.stack": "重ねる",
+	"pack-tree.options.icons.grid": "グリッド",
+	"pack-tree.options.icons.single": "最初のパック",
+	"pack-tree.options.stack_icons": "重ねるアイコン数",
+	"pack-tree.options.counter": "カウンター",
+	"pack-tree.options.counter.both": "パックとグループ",
+	"pack-tree.options.counter.packs": "パック",
+	"pack-tree.options.count_depth": "パックの数え方",
+	"pack-tree.options.count_depth.all": "すべての階層",
+	"pack-tree.options.count_depth.direct": "直下のみ"
 }

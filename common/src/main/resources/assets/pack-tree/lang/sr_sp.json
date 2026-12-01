@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Група %s, пакета: %s, проширена",
 	"pack-tree.narration.closed": "Група %s, пакета: %s, скупљена",
 	"pack-tree.edit_groups": "Уреди групе",
-	"pack-tree.rename": "Преименуј групу"
+	"pack-tree.rename": "Преименуј групу",
+	"pack-tree.options.icons": "Иконе група",
+	"pack-tree.options.icons.stack": "Гомила",
+	"pack-tree.options.icons.grid": "Мрежа",
+	"pack-tree.options.icons.single": "Први пакет",
+	"pack-tree.options.stack_icons": "Икона у гомили",
+	"pack-tree.options.counter": "Бројач",
+	"pack-tree.options.counter.both": "Пакети и групе",
+	"pack-tree.options.counter.packs": "Пакети",
+	"pack-tree.options.count_depth": "Бројање пакета",
+	"pack-tree.options.count_depth.all": "Сви нивои",
+	"pack-tree.options.count_depth.direct": "Само директно"
 }

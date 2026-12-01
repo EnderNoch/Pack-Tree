@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Gruppe %s, %s pakker, foldet ud",
 	"pack-tree.narration.closed": "Gruppe %s, %s pakker, foldet sammen",
 	"pack-tree.edit_groups": "Rediger grupper",
-	"pack-tree.rename": "Omdøb gruppe"
+	"pack-tree.rename": "Omdøb gruppe",
+	"pack-tree.options.icons": "Gruppeikoner",
+	"pack-tree.options.icons.stack": "Stak",
+	"pack-tree.options.icons.grid": "Gitter",
+	"pack-tree.options.icons.single": "Første pakke",
+	"pack-tree.options.stack_icons": "Ikoner i stakken",
+	"pack-tree.options.counter": "Tæller",
+	"pack-tree.options.counter.both": "Pakker og grupper",
+	"pack-tree.options.counter.packs": "Pakker",
+	"pack-tree.options.count_depth": "Tæl pakker",
+	"pack-tree.options.count_depth.all": "Alle niveauer",
+	"pack-tree.options.count_depth.direct": "Kun direkte"
 }

@@ -15,6 +15,11 @@
 	"license": "MIT",
 	"icon": "assets/pack-tree/icon.png",
 	"environment": "client",
+	"entrypoints": {
+		"modmenu": [
+			"pl.endernoch.packtree.fabric.ModMenuIntegration"
+		]
+	},
 	"mixins": [
 		"pack-tree.mixins.json"
 	],

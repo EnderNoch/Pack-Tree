@@ -11,6 +11,9 @@ public interface PackTreeScreen {
 	 */
 	boolean packtree$isEditing(PackTreeList list);
 
+	/** Whether this is the Selected (turned-on packs) list, the only one with groups. */
+	boolean packtree$isSelectedList(PackTreeList list);
+
 	/** Packs were ticked in this list: only one list at a time can have ticked packs. */
 	void packtree$marked(PackTreeList list);
 

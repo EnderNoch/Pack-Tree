@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Nhóm %s, %s gói, đã mở rộng",
 	"pack-tree.narration.closed": "Nhóm %s, %s gói, đã thu gọn",
 	"pack-tree.edit_groups": "Chỉnh sửa nhóm",
-	"pack-tree.rename": "Đổi tên nhóm"
+	"pack-tree.rename": "Đổi tên nhóm",
+	"pack-tree.options.icons": "Biểu tượng nhóm",
+	"pack-tree.options.icons.stack": "Chồng",
+	"pack-tree.options.icons.grid": "Lưới",
+	"pack-tree.options.icons.single": "Gói đầu tiên",
+	"pack-tree.options.stack_icons": "Số biểu tượng trong chồng",
+	"pack-tree.options.counter": "Bộ đếm",
+	"pack-tree.options.counter.both": "Gói và nhóm",
+	"pack-tree.options.counter.packs": "Gói",
+	"pack-tree.options.count_depth": "Đếm gói",
+	"pack-tree.options.count_depth.all": "Mọi cấp",
+	"pack-tree.options.count_depth.direct": "Chỉ trực tiếp"
 }

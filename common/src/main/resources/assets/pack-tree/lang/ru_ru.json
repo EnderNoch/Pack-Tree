@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Группа %s, наборов: %s, развёрнута",
 	"pack-tree.narration.closed": "Группа %s, наборов: %s, свёрнута",
 	"pack-tree.edit_groups": "Изменить группы",
-	"pack-tree.rename": "Переименовать группу"
+	"pack-tree.rename": "Переименовать группу",
+	"pack-tree.options.icons": "Значки групп",
+	"pack-tree.options.icons.stack": "Стопка",
+	"pack-tree.options.icons.grid": "Сетка",
+	"pack-tree.options.icons.single": "Первый набор",
+	"pack-tree.options.stack_icons": "Значков в стопке",
+	"pack-tree.options.counter": "Счётчик",
+	"pack-tree.options.counter.both": "Наборы и группы",
+	"pack-tree.options.counter.packs": "Наборы",
+	"pack-tree.options.count_depth": "Считать наборы",
+	"pack-tree.options.count_depth.all": "Все уровни",
+	"pack-tree.options.count_depth.direct": "Только прямо"
 }

@@ -39,6 +39,12 @@ public interface PackTreeList {
 	/** Ticked packs that are not inside one of {@link #packtree$pickedGroups()}. */
 	List<String> packtree$pickedLoosePacks();
 
+	/**
+	 * Moves the ticked packs together, to where the first of them is, keeping their own order, so the new group is
+	 * one block instead of several pieces. Packs that are fixed in place are never passed.
+	 */
+	void packtree$gatherMarked();
+
 	/** The ticked packs, in their real order in this list. */
 	List<PackSelectionModel.Entry> packtree$markedEntries();
 

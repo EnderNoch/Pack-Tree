@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Skupina %s, balíčky: %s, rozbalená",
 	"pack-tree.narration.closed": "Skupina %s, balíčky: %s, sbalená",
 	"pack-tree.edit_groups": "Upravit skupiny",
-	"pack-tree.rename": "Přejmenovat skupinu"
+	"pack-tree.rename": "Přejmenovat skupinu",
+	"pack-tree.options.icons": "Ikony skupin",
+	"pack-tree.options.icons.stack": "Hromádka",
+	"pack-tree.options.icons.grid": "Mřížka",
+	"pack-tree.options.icons.single": "První balíček",
+	"pack-tree.options.stack_icons": "Ikony v hromádce",
+	"pack-tree.options.counter": "Počítadlo",
+	"pack-tree.options.counter.both": "Balíčky a skupiny",
+	"pack-tree.options.counter.packs": "Balíčky",
+	"pack-tree.options.count_depth": "Počítat balíčky",
+	"pack-tree.options.count_depth.all": "Všechny úrovně",
+	"pack-tree.options.count_depth.direct": "Jen přímo"
 }

@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Grupul %s, %s pachete, extins",
 	"pack-tree.narration.closed": "Grupul %s, %s pachete, restrâns",
 	"pack-tree.edit_groups": "Editează grupurile",
-	"pack-tree.rename": "Redenumește grupul"
+	"pack-tree.rename": "Redenumește grupul",
+	"pack-tree.options.icons": "Pictogramele grupurilor",
+	"pack-tree.options.icons.stack": "Teanc",
+	"pack-tree.options.icons.grid": "Grilă",
+	"pack-tree.options.icons.single": "Primul pachet",
+	"pack-tree.options.stack_icons": "Pictograme în teanc",
+	"pack-tree.options.counter": "Contor",
+	"pack-tree.options.counter.both": "Pachete și grupuri",
+	"pack-tree.options.counter.packs": "Pachete",
+	"pack-tree.options.count_depth": "Numără pachetele",
+	"pack-tree.options.count_depth.all": "Toate nivelurile",
+	"pack-tree.options.count_depth.direct": "Doar direct"
 }

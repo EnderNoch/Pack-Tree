@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "קבוצה %s, %s חבילות, מורחבת",
 	"pack-tree.narration.closed": "קבוצה %s, %s חבילות, מכווצת",
 	"pack-tree.edit_groups": "ערוך קבוצות",
-	"pack-tree.rename": "שנה שם קבוצה"
+	"pack-tree.rename": "שנה שם קבוצה",
+	"pack-tree.options.icons": "סמלי קבוצות",
+	"pack-tree.options.icons.stack": "ערימה",
+	"pack-tree.options.icons.grid": "רשת",
+	"pack-tree.options.icons.single": "חבילה ראשונה",
+	"pack-tree.options.stack_icons": "סמלים בערימה",
+	"pack-tree.options.counter": "מונה",
+	"pack-tree.options.counter.both": "חבילות וקבוצות",
+	"pack-tree.options.counter.packs": "חבילות",
+	"pack-tree.options.count_depth": "ספירת חבילות",
+	"pack-tree.options.count_depth.all": "כל הרמות",
+	"pack-tree.options.count_depth.direct": "ישירות בלבד"
 }

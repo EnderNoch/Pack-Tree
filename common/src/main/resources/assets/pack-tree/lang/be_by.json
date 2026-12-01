@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Група %s, набораў: %s, разгорнута",
 	"pack-tree.narration.closed": "Група %s, набораў: %s, згорнута",
 	"pack-tree.edit_groups": "Рэдагаваць групы",
-	"pack-tree.rename": "Перайменаваць групу"
+	"pack-tree.rename": "Перайменаваць групу",
+	"pack-tree.options.icons": "Значкі груп",
+	"pack-tree.options.icons.stack": "Стос",
+	"pack-tree.options.icons.grid": "Сетка",
+	"pack-tree.options.icons.single": "Першы набор",
+	"pack-tree.options.stack_icons": "Значкоў у стосе",
+	"pack-tree.options.counter": "Лічыльнік",
+	"pack-tree.options.counter.both": "Наборы і групы",
+	"pack-tree.options.counter.packs": "Наборы",
+	"pack-tree.options.count_depth": "Лічыць наборы",
+	"pack-tree.options.count_depth.all": "Усе ўзроўні",
+	"pack-tree.options.count_depth.direct": "Толькі наўпрост"
 }

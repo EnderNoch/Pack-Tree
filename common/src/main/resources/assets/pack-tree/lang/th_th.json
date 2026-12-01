@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "กลุ่ม %s, %s แพ็ก, ขยายอยู่",
 	"pack-tree.narration.closed": "กลุ่ม %s, %s แพ็ก, ยุบอยู่",
 	"pack-tree.edit_groups": "แก้ไขกลุ่ม",
-	"pack-tree.rename": "เปลี่ยนชื่อกลุ่ม"
+	"pack-tree.rename": "เปลี่ยนชื่อกลุ่ม",
+	"pack-tree.options.icons": "ไอคอนกลุ่ม",
+	"pack-tree.options.icons.stack": "ซ้อน",
+	"pack-tree.options.icons.grid": "ตาราง",
+	"pack-tree.options.icons.single": "แพ็กแรก",
+	"pack-tree.options.stack_icons": "ไอคอนในกองซ้อน",
+	"pack-tree.options.counter": "ตัวนับ",
+	"pack-tree.options.counter.both": "แพ็กและกลุ่ม",
+	"pack-tree.options.counter.packs": "แพ็ก",
+	"pack-tree.options.count_depth": "นับแพ็ก",
+	"pack-tree.options.count_depth.all": "ทุกระดับ",
+	"pack-tree.options.count_depth.direct": "เฉพาะโดยตรง"
 }

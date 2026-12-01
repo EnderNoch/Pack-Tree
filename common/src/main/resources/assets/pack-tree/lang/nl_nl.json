@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Groep %s, %s pakketten, uitgeklapt",
 	"pack-tree.narration.closed": "Groep %s, %s pakketten, ingeklapt",
 	"pack-tree.edit_groups": "Groepen bewerken",
-	"pack-tree.rename": "Groep hernoemen"
+	"pack-tree.rename": "Groep hernoemen",
+	"pack-tree.options.icons": "Groepspictogrammen",
+	"pack-tree.options.icons.stack": "Stapel",
+	"pack-tree.options.icons.grid": "Raster",
+	"pack-tree.options.icons.single": "Eerste pakket",
+	"pack-tree.options.stack_icons": "Pictogrammen in stapel",
+	"pack-tree.options.counter": "Teller",
+	"pack-tree.options.counter.both": "Pakketten en groepen",
+	"pack-tree.options.counter.packs": "Pakketten",
+	"pack-tree.options.count_depth": "Pakketten tellen",
+	"pack-tree.options.count_depth.all": "Alle niveaus",
+	"pack-tree.options.count_depth.direct": "Alleen direct"
 }

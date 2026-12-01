@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Rühm %s, pakke: %s, laiendatud",
 	"pack-tree.narration.closed": "Rühm %s, pakke: %s, ahendatud",
 	"pack-tree.edit_groups": "Muuda rühmi",
-	"pack-tree.rename": "Nimeta rühm ümber"
+	"pack-tree.rename": "Nimeta rühm ümber",
+	"pack-tree.options.icons": "Rühmade ikoonid",
+	"pack-tree.options.icons.stack": "Virn",
+	"pack-tree.options.icons.grid": "Ruudustik",
+	"pack-tree.options.icons.single": "Esimene pakk",
+	"pack-tree.options.stack_icons": "Ikoone virnas",
+	"pack-tree.options.counter": "Loendur",
+	"pack-tree.options.counter.both": "Pakid ja rühmad",
+	"pack-tree.options.counter.packs": "Pakid",
+	"pack-tree.options.count_depth": "Loe pakke",
+	"pack-tree.options.count_depth.all": "Kõik tasemed",
+	"pack-tree.options.count_depth.direct": "Ainult otse"
 }

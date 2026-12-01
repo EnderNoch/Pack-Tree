@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Gruppe %s, %s pakker, utvidet",
 	"pack-tree.narration.closed": "Gruppe %s, %s pakker, skjult",
 	"pack-tree.edit_groups": "Rediger grupper",
-	"pack-tree.rename": "Gi nytt navn til gruppe"
+	"pack-tree.rename": "Gi nytt navn til gruppe",
+	"pack-tree.options.icons": "Gruppeikoner",
+	"pack-tree.options.icons.stack": "Stabel",
+	"pack-tree.options.icons.grid": "Rutenett",
+	"pack-tree.options.icons.single": "Første pakke",
+	"pack-tree.options.stack_icons": "Ikoner i stabelen",
+	"pack-tree.options.counter": "Teller",
+	"pack-tree.options.counter.both": "Pakker og grupper",
+	"pack-tree.options.counter.packs": "Pakker",
+	"pack-tree.options.count_depth": "Tell pakker",
+	"pack-tree.options.count_depth.all": "Alle nivåer",
+	"pack-tree.options.count_depth.direct": "Bare direkte"
 }

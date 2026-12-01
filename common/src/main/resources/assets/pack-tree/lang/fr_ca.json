@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Groupe %s, %s packs, déplié",
 	"pack-tree.narration.closed": "Groupe %s, %s packs, replié",
 	"pack-tree.edit_groups": "Modifier les groupes",
-	"pack-tree.rename": "Renommer le groupe"
+	"pack-tree.rename": "Renommer le groupe",
+	"pack-tree.options.icons": "Icônes des groupes",
+	"pack-tree.options.icons.stack": "Pile",
+	"pack-tree.options.icons.grid": "Grille",
+	"pack-tree.options.icons.single": "Premier pack",
+	"pack-tree.options.stack_icons": "Icônes dans la pile",
+	"pack-tree.options.counter": "Compteur",
+	"pack-tree.options.counter.both": "Packs et groupes",
+	"pack-tree.options.counter.packs": "Packs",
+	"pack-tree.options.count_depth": "Compter les packs",
+	"pack-tree.options.count_depth.all": "Tous les niveaux",
+	"pack-tree.options.count_depth.direct": "Directement dedans"
 }

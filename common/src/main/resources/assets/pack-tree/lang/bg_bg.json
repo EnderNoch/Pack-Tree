@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Група %s, пакети: %s, разгъната",
 	"pack-tree.narration.closed": "Група %s, пакети: %s, свита",
 	"pack-tree.edit_groups": "Редактирай групите",
-	"pack-tree.rename": "Преименувай групата"
+	"pack-tree.rename": "Преименувай групата",
+	"pack-tree.options.icons": "Икони на групите",
+	"pack-tree.options.icons.stack": "Купчина",
+	"pack-tree.options.icons.grid": "Мрежа",
+	"pack-tree.options.icons.single": "Първи пакет",
+	"pack-tree.options.stack_icons": "Икони в купчината",
+	"pack-tree.options.counter": "Брояч",
+	"pack-tree.options.counter.both": "Пакети и групи",
+	"pack-tree.options.counter.packs": "Пакети",
+	"pack-tree.options.count_depth": "Броене на пакети",
+	"pack-tree.options.count_depth.all": "Всички нива",
+	"pack-tree.options.count_depth.direct": "Само пряко"
 }

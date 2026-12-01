@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Group %s, %s packs, expanded",
 	"pack-tree.narration.closed": "Group %s, %s packs, collapsed",
 	"pack-tree.edit_groups": "Edit Groups",
-	"pack-tree.rename": "Rename Group"
+	"pack-tree.rename": "Rename Group",
+	"pack-tree.options.icons": "Group Icons",
+	"pack-tree.options.icons.stack": "Stack",
+	"pack-tree.options.icons.grid": "Grid",
+	"pack-tree.options.icons.single": "First Pack",
+	"pack-tree.options.stack_icons": "Icons in Stack",
+	"pack-tree.options.counter": "Counter",
+	"pack-tree.options.counter.both": "Packs and Groups",
+	"pack-tree.options.counter.packs": "Packs",
+	"pack-tree.options.count_depth": "Count Packs",
+	"pack-tree.options.count_depth.all": "All Levels",
+	"pack-tree.options.count_depth.direct": "Directly Inside"
 }

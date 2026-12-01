@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Hópur %s, %s pakkar, útfelldur",
 	"pack-tree.narration.closed": "Hópur %s, %s pakkar, samanfelldur",
 	"pack-tree.edit_groups": "Breyta hópum",
-	"pack-tree.rename": "Endurnefna hóp"
+	"pack-tree.rename": "Endurnefna hóp",
+	"pack-tree.options.icons": "Hópatákn",
+	"pack-tree.options.icons.stack": "Stafli",
+	"pack-tree.options.icons.grid": "Rist",
+	"pack-tree.options.icons.single": "Fyrsti pakki",
+	"pack-tree.options.stack_icons": "Tákn í stafla",
+	"pack-tree.options.counter": "Teljari",
+	"pack-tree.options.counter.both": "Pakkar og hópar",
+	"pack-tree.options.counter.packs": "Pakkar",
+	"pack-tree.options.count_depth": "Telja pakka",
+	"pack-tree.options.count_depth.all": "Öll stig",
+	"pack-tree.options.count_depth.direct": "Aðeins beint"
 }

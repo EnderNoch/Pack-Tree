@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "그룹 %s, 팩 %s개, 펼쳐짐",
 	"pack-tree.narration.closed": "그룹 %s, 팩 %s개, 접힘",
 	"pack-tree.edit_groups": "그룹 편집",
-	"pack-tree.rename": "그룹 이름 변경"
+	"pack-tree.rename": "그룹 이름 변경",
+	"pack-tree.options.icons": "그룹 아이콘",
+	"pack-tree.options.icons.stack": "겹치기",
+	"pack-tree.options.icons.grid": "격자",
+	"pack-tree.options.icons.single": "첫 번째 팩",
+	"pack-tree.options.stack_icons": "겹칠 아이콘 수",
+	"pack-tree.options.counter": "카운터",
+	"pack-tree.options.counter.both": "팩과 그룹",
+	"pack-tree.options.counter.packs": "팩",
+	"pack-tree.options.count_depth": "팩 세기",
+	"pack-tree.options.count_depth.all": "모든 단계",
+	"pack-tree.options.count_depth.direct": "바로 아래만"
 }

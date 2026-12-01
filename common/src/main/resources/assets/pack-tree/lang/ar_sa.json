@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "المجموعة %s، %s حزم، موسعة",
 	"pack-tree.narration.closed": "المجموعة %s، %s حزم، مطوية",
 	"pack-tree.edit_groups": "تعديل المجموعات",
-	"pack-tree.rename": "إعادة تسمية المجموعة"
+	"pack-tree.rename": "إعادة تسمية المجموعة",
+	"pack-tree.options.icons": "أيقونات المجموعات",
+	"pack-tree.options.icons.stack": "كومة",
+	"pack-tree.options.icons.grid": "شبكة",
+	"pack-tree.options.icons.single": "الحزمة الأولى",
+	"pack-tree.options.stack_icons": "أيقونات في الكومة",
+	"pack-tree.options.counter": "العداد",
+	"pack-tree.options.counter.both": "الحزم والمجموعات",
+	"pack-tree.options.counter.packs": "الحزم",
+	"pack-tree.options.count_depth": "عدّ الحزم",
+	"pack-tree.options.count_depth.all": "كل المستويات",
+	"pack-tree.options.count_depth.direct": "المباشرة فقط"
 }

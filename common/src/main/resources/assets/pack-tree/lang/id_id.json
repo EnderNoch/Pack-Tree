@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Grup %s, %s paket, dibentangkan",
 	"pack-tree.narration.closed": "Grup %s, %s paket, diciutkan",
 	"pack-tree.edit_groups": "Edit Grup",
-	"pack-tree.rename": "Ganti Nama Grup"
+	"pack-tree.rename": "Ganti Nama Grup",
+	"pack-tree.options.icons": "Ikon Grup",
+	"pack-tree.options.icons.stack": "Tumpukan",
+	"pack-tree.options.icons.grid": "Kisi",
+	"pack-tree.options.icons.single": "Paket Pertama",
+	"pack-tree.options.stack_icons": "Ikon dalam Tumpukan",
+	"pack-tree.options.counter": "Penghitung",
+	"pack-tree.options.counter.both": "Paket dan Grup",
+	"pack-tree.options.counter.packs": "Paket",
+	"pack-tree.options.count_depth": "Hitung Paket",
+	"pack-tree.options.count_depth.all": "Semua Tingkat",
+	"pack-tree.options.count_depth.direct": "Langsung Saja"
 }

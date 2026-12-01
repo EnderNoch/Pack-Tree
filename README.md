@@ -19,15 +19,21 @@ them in stay exactly the same.
   green tick and name the folder. The name starts as what the ticked packs' names have in common.
   The red cross or Esc cancels. The checkbox is on the left, so buttons other mods add at the right
   end of a row, such as Respackopts' settings button, still work.
+- **Groups live in the Selected list only.** A pack that is turned off leaves its group, and the
+  Available list stays as in vanilla. Before each change the old `config/pack-tree.json` is kept as
+  `pack-tree.json.bak`.
 - **Groups can hold groups.** Tick whole groups (with their checkbox) and press the green tick: they go
   inside the new group, each keeping its own packs, open/closed state and name.
+  The number on the right is the packs inside (all levels); a small bundle and a second number
+  show how many groups sit directly inside.
 - **While editing, a hovered group shows a feather and ×:** the feather renames the group, ×
   removes it (the packs stay where they are). Groups still open and close while editing. Expand
   All and Collapse All are greyed out while there are no groups.
 - **The up and down arrows follow the tree.** A pack or a group passes the pack or closed group
-  next to it, goes into an open group next to it, and from the first row (up) or last row (down) of
-  a group leaves it for the top level, passing the rest of the outer group so no group gets split.
-  Hover a group's icon for its own arrows. Going into a group never changes the real order.
+  next to it and goes into an open group next to it. From the first row (up) or last row (down) of a
+  group it leaves for the top level, passing the rest of the outer group so no group gets split; a
+  group left empty is removed. Hover a group's icon for its own arrows. Going into a group never
+  changes the real order.
 - **A folder only holds packs that already stand next to each other.** If another pack sits between
   two packs of the same folder, you get two folders with the same name. So reading the tree from top
   to bottom always gives the real order, and moving packs works the same as in vanilla.
@@ -52,6 +58,11 @@ them in stay exactly the same.
 3. Start the game and open Options → Resource Packs.
 
 ## Settings
+
+In the game: Mod Menu (Fabric, Quilt) or the mod list (NeoForge, Forge), Pack Tree, the settings
+button. **Group Icons**: Stack (the first packs fanned out), Grid (2 × 2) or First Pack; **Icons in
+Stack**: 2–5; **Counter**: Packs and Groups, Packs or Off; **Count Packs**: All Levels or Directly
+Inside. They are saved in `config/pack-tree.json` too.
 
 Folders are saved in `config/pack-tree.json`, which is read again whenever it changes, even with
 the game running. You can also write rules there by hand:
@@ -134,16 +145,24 @@ je wczytuje, zostają dokładnie takie same.
   potem zielony ptaszek u góry i nazwa folderu. Czerwony krzyżyk albo Esc anuluje. Ptaszek jest po
   lewej, więc przyciski innych modów z prawej strony wiersza (np. ustawienia Respackopts) dalej
   działają.
+- **Grupy są tylko w liście Wybrane.** Wyłączona paczka wychodzi ze swojej grupy, a lista Dostępne
+  wygląda jak w zwykłej grze. Przed każdą zmianą poprzedni `config/pack-tree.json` zostaje jako
+  `pack-tree.json.bak`.
+- **Ustawienia** (Mod Menu albo lista modów → Pack Tree → przycisk ustawień): ikony grup (stos, siatka 2 × 2
+  albo pierwsza paczka), liczba ikon w stosie (2–5), licznik (paczki i grupy, same paczki albo wyłączony)
+  i liczenie paczek (wszystkie poziomy albo tylko bezpośrednio).
 - **Grupy mogą być w grupach.** Zaznacz całe grupy (ich ptaszkiem) i kliknij zielony ptaszek: trafią do
   nowej grupy, każda ze swoimi paczkami, stanem i nazwą.
+  Liczba po prawej to paczki w środku (na wszystkich poziomach), a mały woreczek z drugą liczbą
+  pokazuje, ile grup jest bezpośrednio w środku.
 - **W edycji grupa po najechaniu pokazuje piórko i ×:** piórko zmienia nazwę grupy, × ją
   usuwa (paczki zostają na miejscu). Grupy dalej się zwijają i rozwijają podczas edycji. Rozwiń
   i Zwiń wszystkie są szare, dopóki nie ma żadnej grupy.
 - **Strzałki w górę i w dół działają po drzewie.** Paczka albo grupa przeskakuje sąsiednią paczkę
-  albo zamkniętą grupę, wchodzi do sąsiedniej otwartej grupy, a z pierwszego (w górę) albo
-  ostatniego (w dół) miejsca w grupie wychodzi na sam wierzch, bez grupy, omijając resztę
-  zewnętrznej grupy, żeby żadna się nie rozpadła. Grupa ma swoje strzałki na ikonie po najechaniu.
-  Wejście do grupy nigdy nie zmienia prawdziwej kolejności.
+  albo zamkniętą grupę i wchodzi do sąsiedniej otwartej grupy. Z pierwszego (w górę) albo ostatniego
+  (w dół) miejsca w grupie wychodzi na sam wierzch, bez grupy, omijając resztę zewnętrznej grupy;
+  grupa, która zostanie pusta, znika. Grupa ma swoje strzałki na ikonie po najechaniu. Wejście do
+  grupy nigdy nie zmienia prawdziwej kolejności.
 - **Folder obejmuje tylko paczki, które już stoją obok siebie.** Gdy między nimi jest inna paczka,
   powstają dwa foldery o tej samej nazwie, więc drzewo czytane od góry zawsze daje prawdziwą kolejność.
 - **Kliknięcie w wiersz folderu otwiera go albo zamyka**; z klawiatury Enter lub Spacja, ← zamyka,

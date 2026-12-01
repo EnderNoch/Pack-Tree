@@ -201,6 +201,8 @@ public abstract class PackSelectionScreenMixin extends Screen implements PackTre
 		List<String> ids = list.packtree$pickedLoosePacks();
 		String suggested = PackGrouping.autoName(picked);
 		this.minecraft.gui.setScreen(new GroupNameScreen(this, Component.translatable("pack-tree.new_group"), suggested, name -> {
+			// Ticked packs that are not next to each other are first moved together, so the group is one block.
+			list.packtree$gatherMarked();
 			PackTreeConfig.addGroup(name, ids, childGroups);
 			// Show the new folder open, so it is clear where the packs went.
 			PackTreeConfig.setExpanded(list.packtree$folderKey(name), true);
@@ -226,7 +228,12 @@ public abstract class PackSelectionScreenMixin extends Screen implements PackTre
 
 	@Override
 	public boolean packtree$isEditing(PackTreeList list) {
-		return this.packtree$editing && (Object) this.selectedPackList == list;
+		return this.packtree$editing && this.packtree$isSelectedList(list);
+	}
+
+	@Override
+	public boolean packtree$isSelectedList(PackTreeList list) {
+		return (Object) this.selectedPackList == list;
 	}
 
 	@Override

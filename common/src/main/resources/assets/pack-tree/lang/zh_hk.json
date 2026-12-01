@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "群組 %s，%s 個包，已展開",
 	"pack-tree.narration.closed": "群組 %s，%s 個包，已收合",
 	"pack-tree.edit_groups": "編輯群組",
-	"pack-tree.rename": "重新命名群組"
+	"pack-tree.rename": "重新命名群組",
+	"pack-tree.options.icons": "群組圖示",
+	"pack-tree.options.icons.stack": "堆疊",
+	"pack-tree.options.icons.grid": "格狀",
+	"pack-tree.options.icons.single": "第一個包",
+	"pack-tree.options.stack_icons": "堆疊圖示數",
+	"pack-tree.options.counter": "計數",
+	"pack-tree.options.counter.both": "包與群組",
+	"pack-tree.options.counter.packs": "包",
+	"pack-tree.options.count_depth": "包的計數",
+	"pack-tree.options.count_depth.all": "所有層級",
+	"pack-tree.options.count_depth.direct": "僅直接包含"
 }

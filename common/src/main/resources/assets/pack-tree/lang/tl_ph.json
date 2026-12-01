@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Grupo %s, %s pack, nakabukas",
 	"pack-tree.narration.closed": "Grupo %s, %s pack, nakatiklop",
 	"pack-tree.edit_groups": "I-edit ang mga Grupo",
-	"pack-tree.rename": "Palitan ang Pangalan ng Grupo"
+	"pack-tree.rename": "Palitan ang Pangalan ng Grupo",
+	"pack-tree.options.icons": "Mga Icon ng Grupo",
+	"pack-tree.options.icons.stack": "Patong",
+	"pack-tree.options.icons.grid": "Grid",
+	"pack-tree.options.icons.single": "Unang Pack",
+	"pack-tree.options.stack_icons": "Mga Icon sa Patong",
+	"pack-tree.options.counter": "Bilang",
+	"pack-tree.options.counter.both": "Mga Pack at Grupo",
+	"pack-tree.options.counter.packs": "Mga Pack",
+	"pack-tree.options.count_depth": "Bilangin ang Pack",
+	"pack-tree.options.count_depth.all": "Lahat ng Antas",
+	"pack-tree.options.count_depth.direct": "Direkta Lang"
 }

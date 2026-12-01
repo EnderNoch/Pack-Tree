@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Grup %s, %s paquets, desplegat",
 	"pack-tree.narration.closed": "Grup %s, %s paquets, plegat",
 	"pack-tree.edit_groups": "Edita els grups",
-	"pack-tree.rename": "Canvia el nom del grup"
+	"pack-tree.rename": "Canvia el nom del grup",
+	"pack-tree.options.icons": "Icones dels grups",
+	"pack-tree.options.icons.stack": "Pila",
+	"pack-tree.options.icons.grid": "Quadrícula",
+	"pack-tree.options.icons.single": "Primer paquet",
+	"pack-tree.options.stack_icons": "Icones a la pila",
+	"pack-tree.options.counter": "Comptador",
+	"pack-tree.options.counter.both": "Paquets i grups",
+	"pack-tree.options.counter.packs": "Paquets",
+	"pack-tree.options.count_depth": "Comptar paquets",
+	"pack-tree.options.count_depth.all": "Tots els nivells",
+	"pack-tree.options.count_depth.direct": "Només directes"
 }

@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Grupa %s, paczki: %s, rozwinięta",
 	"pack-tree.narration.closed": "Grupa %s, paczki: %s, zwinięta",
 	"pack-tree.edit_groups": "Edytuj grupy",
-	"pack-tree.rename": "Zmień nazwę grupy"
+	"pack-tree.rename": "Zmień nazwę grupy",
+	"pack-tree.options.icons": "Ikony grup",
+	"pack-tree.options.icons.stack": "Stos",
+	"pack-tree.options.icons.grid": "Siatka",
+	"pack-tree.options.icons.single": "Pierwsza paczka",
+	"pack-tree.options.stack_icons": "Ikony w stosie",
+	"pack-tree.options.counter": "Licznik",
+	"pack-tree.options.counter.both": "Paczki i grupy",
+	"pack-tree.options.counter.packs": "Paczki",
+	"pack-tree.options.count_depth": "Liczenie paczek",
+	"pack-tree.options.count_depth.all": "Wszystkie poziomy",
+	"pack-tree.options.count_depth.direct": "Tylko bezpośrednio"
 }

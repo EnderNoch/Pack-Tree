@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Ομάδα %s, πακέτα: %s, ανεπτυγμένη",
 	"pack-tree.narration.closed": "Ομάδα %s, πακέτα: %s, συμπτυγμένη",
 	"pack-tree.edit_groups": "Επεξεργασία ομάδων",
-	"pack-tree.rename": "Μετονομασία ομάδας"
+	"pack-tree.rename": "Μετονομασία ομάδας",
+	"pack-tree.options.icons": "Εικονίδια ομάδων",
+	"pack-tree.options.icons.stack": "Στοίβα",
+	"pack-tree.options.icons.grid": "Πλέγμα",
+	"pack-tree.options.icons.single": "Πρώτο πακέτο",
+	"pack-tree.options.stack_icons": "Εικονίδια στη στοίβα",
+	"pack-tree.options.counter": "Μετρητής",
+	"pack-tree.options.counter.both": "Πακέτα και ομάδες",
+	"pack-tree.options.counter.packs": "Πακέτα",
+	"pack-tree.options.count_depth": "Μέτρηση πακέτων",
+	"pack-tree.options.count_depth.all": "Όλα τα επίπεδα",
+	"pack-tree.options.count_depth.direct": "Μόνο άμεσα"
 }

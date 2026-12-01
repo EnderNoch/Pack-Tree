@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Ryhmä %s, %s pakettia, laajennettu",
 	"pack-tree.narration.closed": "Ryhmä %s, %s pakettia, kutistettu",
 	"pack-tree.edit_groups": "Muokkaa ryhmiä",
-	"pack-tree.rename": "Nimeä ryhmä uudelleen"
+	"pack-tree.rename": "Nimeä ryhmä uudelleen",
+	"pack-tree.options.icons": "Ryhmien kuvakkeet",
+	"pack-tree.options.icons.stack": "Pino",
+	"pack-tree.options.icons.grid": "Ruudukko",
+	"pack-tree.options.icons.single": "Ensimmäinen paketti",
+	"pack-tree.options.stack_icons": "Kuvakkeita pinossa",
+	"pack-tree.options.counter": "Laskuri",
+	"pack-tree.options.counter.both": "Paketit ja ryhmät",
+	"pack-tree.options.counter.packs": "Paketit",
+	"pack-tree.options.count_depth": "Laske paketit",
+	"pack-tree.options.count_depth.all": "Kaikki tasot",
+	"pack-tree.options.count_depth.direct": "Vain suoraan"
 }

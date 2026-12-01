@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Groep %s, %s pakke, oopgevou",
 	"pack-tree.narration.closed": "Groep %s, %s pakke, toegevou",
 	"pack-tree.edit_groups": "Wysig groepe",
-	"pack-tree.rename": "Hernoem groep"
+	"pack-tree.rename": "Hernoem groep",
+	"pack-tree.options.icons": "Groepikone",
+	"pack-tree.options.icons.stack": "Stapel",
+	"pack-tree.options.icons.grid": "Rooster",
+	"pack-tree.options.icons.single": "Eerste pak",
+	"pack-tree.options.stack_icons": "Ikone in stapel",
+	"pack-tree.options.counter": "Teller",
+	"pack-tree.options.counter.both": "Pakke en groepe",
+	"pack-tree.options.counter.packs": "Pakke",
+	"pack-tree.options.count_depth": "Tel pakke",
+	"pack-tree.options.count_depth.all": "Alle vlakke",
+	"pack-tree.options.count_depth.direct": "Net direk"
 }

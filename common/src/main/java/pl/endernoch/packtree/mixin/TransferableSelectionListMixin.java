@@ -72,6 +72,10 @@ public abstract class TransferableSelectionListMixin extends ObjectSelectionList
 	@Unique
 	private boolean packtree$focusDone;
 
+	/** True while a block of packs is moved step by step (see packtree$moveBlock). */
+	@Unique
+	private boolean packtree$movingBlock;
+
 	/** Folders closed by hand during the current search; forgotten when the search box is emptied. */
 	@Unique
 	private Set<String> packtree$closedWhileSearching = new HashSet<>();
@@ -170,7 +174,7 @@ public abstract class TransferableSelectionListMixin extends ObjectSelectionList
 			return;
 		}
 		List<String> folders = new ArrayList<>();
-		packtree$collectFolders(PackGrouping.group(this.packtree$entries), folders);
+		packtree$collectFolders(this.packtree$tree(), folders);
 		for (String folder : folders) {
 			PackTreeConfig.setExpanded(this.packtree$folderKey(folder), open);
 		}
@@ -186,6 +190,40 @@ public abstract class TransferableSelectionListMixin extends ObjectSelectionList
 	@Override
 	public void packtree$clearMarks() {
 		this.packtree$marked.clear();
+	}
+
+	@Override
+	public void packtree$gatherMarked() {
+		this.packtree$movingBlock = true;
+		try {
+			this.packtree$gatherSteps();
+		} finally {
+			this.packtree$movingBlock = false;
+		}
+	}
+
+	@Unique
+	private void packtree$gatherSteps() {
+		List<PackSelectionModel.Entry> order = new ArrayList<>(this.packtree$entries);
+		int gap = 0;
+		boolean started = false;
+		for (PackSelectionModel.Entry pack : order) {
+			boolean ticked = this.packtree$marked.contains(pack.getId());
+			if (!started) {
+				started = ticked;
+				continue;
+			}
+			if (ticked) {
+				for (int step = 0; step < gap && pack.canMoveUp(); step++) {
+					pack.moveUp();
+				}
+			} else if (pack.isFixedPosition()) {
+				// Nothing passes a pack that is fixed in place: the rest stays where it is.
+				return;
+			} else {
+				gap++;
+			}
+		}
 	}
 
 	@Override
@@ -216,6 +254,22 @@ public abstract class TransferableSelectionListMixin extends ObjectSelectionList
 			}
 		}
 		return null;
+	}
+
+	/**
+	 * The rows of this list. Only the Selected list has groups: in the Available list the packs are not loaded, so
+	 * their order means nothing and they are listed as in vanilla.
+	 */
+	@Unique
+	private List<PackGrouping.Node> packtree$tree() {
+		if (this.screen instanceof PackTreeScreen tree && !tree.packtree$isSelectedList(this)) {
+			List<PackGrouping.Node> plain = new ArrayList<>();
+			for (PackSelectionModel.Entry pack : this.packtree$entries) {
+				plain.add(new PackGrouping.Node(null, false, List.of(pack), List.of()));
+			}
+			return plain;
+		}
+		return PackGrouping.group(this.packtree$entries);
 	}
 
 	@Unique
@@ -284,7 +338,19 @@ public abstract class TransferableSelectionListMixin extends ObjectSelectionList
 
 	/** Moves a block of packs past {@code count} packs, one step at a time, keeping the block's own order. */
 	@Unique
-	private static void packtree$moveBlock(List<PackSelectionModel.Entry> block, boolean up, int count) {
+	private void packtree$moveBlock(List<PackSelectionModel.Entry> block, boolean up, int count) {
+		// Each step makes the game rebuild the list with the moved pack as the "transferred" one, which normally
+		// opens its group; while a whole block moves, groups keep their open/closed state.
+		this.packtree$movingBlock = true;
+		try {
+			this.packtree$moveBlockSteps(block, up, count);
+		} finally {
+			this.packtree$movingBlock = false;
+		}
+	}
+
+	@Unique
+	private void packtree$moveBlockSteps(List<PackSelectionModel.Entry> block, boolean up, int count) {
 		List<PackSelectionModel.Entry> order = new ArrayList<>(block);
 		if (!up) {
 			java.util.Collections.reverse(order);
@@ -302,13 +368,13 @@ public abstract class TransferableSelectionListMixin extends ObjectSelectionList
 
 	@Unique
 	private PackGrouping.@Nullable Spot packtree$spotOfPack(PackSelectionModel.Entry pack) {
-		return packtree$find(PackGrouping.group(this.packtree$entries), List.of(),
+		return packtree$find(this.packtree$tree(), List.of(),
 			node -> node.folder() == null && node.packs().get(0).getId().equals(pack.getId()));
 	}
 
 	@Unique
 	private PackGrouping.@Nullable Spot packtree$spotOfGroup(String group) {
-		return packtree$find(PackGrouping.group(this.packtree$entries), List.of(),
+		return packtree$find(this.packtree$tree(), List.of(),
 			node -> packtree$isRuleGroup(node) && node.folder().equalsIgnoreCase(group));
 	}
 
@@ -413,7 +479,7 @@ public abstract class TransferableSelectionListMixin extends ObjectSelectionList
 		this.packtree$childRows = new IdentityHashMap<>();
 		this.packtree$hasGroups = false;
 		this.packtree$focusDone = false;
-		this.packtree$addNodes(PackGrouping.group(this.packtree$entries), 0, new boolean[0], transferred, focusFolder);
+		this.packtree$addNodes(this.packtree$tree(), 0, new boolean[0], transferred, focusFolder);
 		this.packtree$oldPlain = Map.of();
 		this.packtree$oldChild = Map.of();
 		this.refreshScrollAmount();
@@ -462,15 +528,18 @@ public abstract class TransferableSelectionListMixin extends ObjectSelectionList
 				}
 				open = !this.packtree$closedWhileSearching.contains(key);
 			} else {
-				// A pack that was just added, removed or moved stays in sight: open its group.
-				if (holdsTransferred) {
+				// A pack that was just added, removed or moved stays in sight: open its group (not while a whole
+				// group or block is being moved, which must keep a closed group closed).
+				if (holdsTransferred && !this.packtree$movingBlock) {
 					PackTreeConfig.setExpanded(key, true);
 				}
 				open = PackTreeConfig.isExpanded(key);
 			}
 
+			int subgroups = (int) node.children().stream().filter(child -> child.folder() != null).count();
+			int directPacks = (int) node.children().stream().filter(child -> child.folder() == null).count();
 			FolderEntry folder = new FolderEntry(self, key, node.folder(), node.packs(), open, node.fromRule(),
-				this.packtree$isEditing(), depth, continues, last);
+				this.packtree$isEditing(), depth, continues, last, subgroups, directPacks);
 			this.addEntry(folder, FolderEntry.HEIGHT);
 			if (!this.packtree$focusDone && key.equals(focusFolder)) {
 				this.screen.setFocused(self);
@@ -514,14 +583,14 @@ public abstract class TransferableSelectionListMixin extends ObjectSelectionList
 	@Override
 	public List<String> packtree$pickedGroups() {
 		List<String> groups = new ArrayList<>();
-		this.packtree$collectPicked(PackGrouping.group(this.packtree$entries), groups, new ArrayList<>());
+		this.packtree$collectPicked(this.packtree$tree(), groups, new ArrayList<>());
 		return groups;
 	}
 
 	@Override
 	public List<String> packtree$pickedLoosePacks() {
 		List<String> packs = new ArrayList<>();
-		this.packtree$collectPicked(PackGrouping.group(this.packtree$entries), new ArrayList<>(), packs);
+		this.packtree$collectPicked(this.packtree$tree(), new ArrayList<>(), packs);
 		return packs;
 	}
 

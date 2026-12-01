@@ -41,6 +41,14 @@ public final class PackTreeConfig {
 	public static final class Settings {
 		/** Also group packs whose names start with the same word, without a rule below. Off by default. */
 		public boolean autoGroup = false;
+		/** Group row icon: "stack" (icons fanned out), "grid" (2 x 2) or "single" (the first pack only). */
+		public String iconStyle = "stack";
+		/** How many icons the stack shows, 2-5. */
+		public int stackIcons = 3;
+		/** Counter on a group row: "both" (packs and groups inside), "packs" or "off". */
+		public String counter = "both";
+		/** Count the packs on every level inside (true) or only those directly in the group (false). */
+		public boolean countAllLevels = true;
 		/** A folder is only made for at least this many packs in a row. */
 		public int minGroupSize = 2;
 		/**
@@ -202,6 +210,28 @@ public final class PackTreeConfig {
 		}
 	}
 
+	/** Writes the current settings (the options screen changes them in place). */
+	public static synchronized void saveSettings() {
+		save(settings());
+	}
+
+	/** Takes the pack (by its exact id) out of every group; does nothing when no group lists it. */
+	public static synchronized void removePackEverywhere(String packId) {
+		Settings current = settings();
+		boolean changed = false;
+		for (GroupRule rule : current.groups) {
+			if (rule != null && rule.packs != null && rule.packs.stream().anyMatch(pattern -> pattern.equalsIgnoreCase(packId))) {
+				rule.packs = new ArrayList<>(rule.packs);
+				rule.packs.removeIf(pattern -> pattern.equalsIgnoreCase(packId));
+				changed = true;
+			}
+		}
+		if (changed) {
+			dropEmpty(current);
+			save(current);
+		}
+	}
+
 	/** Puts one pack in this group (or in none, for null), taking it out of the group it was in. */
 	public static synchronized void setPackGroup(String packId, String group) {
 		Settings current = settings();
@@ -302,6 +332,10 @@ public final class PackTreeConfig {
 	private static void save(Settings current) {
 		try {
 			Files.createDirectories(SETTINGS.getParent());
+			// Keep the previous file as pack-tree.json.bak, so a change made by mistake can be undone by hand.
+			if (Files.exists(SETTINGS)) {
+				Files.copy(SETTINGS, SETTINGS.resolveSibling("pack-tree.json.bak"), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+			}
 			Files.writeString(SETTINGS, GSON.toJson(current));
 		} catch (IOException e) {
 			LOGGER.warn("Could not write {}", SETTINGS, e);

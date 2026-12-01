@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "समूह %s, %s पैक, फैला हुआ",
 	"pack-tree.narration.closed": "समूह %s, %s पैक, समेटा हुआ",
 	"pack-tree.edit_groups": "समूह संपादित करें",
-	"pack-tree.rename": "समूह का नाम बदलें"
+	"pack-tree.rename": "समूह का नाम बदलें",
+	"pack-tree.options.icons": "समूह आइकन",
+	"pack-tree.options.icons.stack": "ढेर",
+	"pack-tree.options.icons.grid": "ग्रिड",
+	"pack-tree.options.icons.single": "पहला पैक",
+	"pack-tree.options.stack_icons": "ढेर में आइकन",
+	"pack-tree.options.counter": "गिनती",
+	"pack-tree.options.counter.both": "पैक और समूह",
+	"pack-tree.options.counter.packs": "पैक",
+	"pack-tree.options.count_depth": "पैक गिनें",
+	"pack-tree.options.count_depth.all": "सभी स्तर",
+	"pack-tree.options.count_depth.direct": "केवल सीधे"
 }

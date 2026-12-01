@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Grupė %s, paketų: %s, išskleista",
 	"pack-tree.narration.closed": "Grupė %s, paketų: %s, suskleista",
 	"pack-tree.edit_groups": "Redaguoti grupes",
-	"pack-tree.rename": "Pervadinti grupę"
+	"pack-tree.rename": "Pervadinti grupę",
+	"pack-tree.options.icons": "Grupių piktogramos",
+	"pack-tree.options.icons.stack": "Krūvelė",
+	"pack-tree.options.icons.grid": "Tinklelis",
+	"pack-tree.options.icons.single": "Pirmas paketas",
+	"pack-tree.options.stack_icons": "Piktogramų krūvelėje",
+	"pack-tree.options.counter": "Skaitiklis",
+	"pack-tree.options.counter.both": "Paketai ir grupės",
+	"pack-tree.options.counter.packs": "Paketai",
+	"pack-tree.options.count_depth": "Skaičiuoti paketus",
+	"pack-tree.options.count_depth.all": "Visi lygiai",
+	"pack-tree.options.count_depth.direct": "Tik tiesiogiai"
 }

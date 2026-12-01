@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "Grupo %s, %s pakoj, malfaldita",
 	"pack-tree.narration.closed": "Grupo %s, %s pakoj, faldita",
 	"pack-tree.edit_groups": "Redakti grupojn",
-	"pack-tree.rename": "Renomi grupon"
+	"pack-tree.rename": "Renomi grupon",
+	"pack-tree.options.icons": "Grupaj piktogramoj",
+	"pack-tree.options.icons.stack": "Stako",
+	"pack-tree.options.icons.grid": "Krado",
+	"pack-tree.options.icons.single": "Unua pako",
+	"pack-tree.options.stack_icons": "Piktogramoj en stako",
+	"pack-tree.options.counter": "Nombrilo",
+	"pack-tree.options.counter.both": "Pakoj kaj grupoj",
+	"pack-tree.options.counter.packs": "Pakoj",
+	"pack-tree.options.count_depth": "Kalkuli pakojn",
+	"pack-tree.options.count_depth.all": "Ĉiuj niveloj",
+	"pack-tree.options.count_depth.direct": "Nur rekte"
 }

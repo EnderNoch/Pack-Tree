@@ -9,5 +9,16 @@
 	"pack-tree.narration.open": "分组 %s，%s 个包，已展开",
 	"pack-tree.narration.closed": "分组 %s，%s 个包，已折叠",
 	"pack-tree.edit_groups": "编辑分组",
-	"pack-tree.rename": "重命名分组"
+	"pack-tree.rename": "重命名分组",
+	"pack-tree.options.icons": "分组图标",
+	"pack-tree.options.icons.stack": "堆叠",
+	"pack-tree.options.icons.grid": "网格",
+	"pack-tree.options.icons.single": "第一个包",
+	"pack-tree.options.stack_icons": "堆叠图标数",
+	"pack-tree.options.counter": "计数",
+	"pack-tree.options.counter.both": "包和分组",
+	"pack-tree.options.counter.packs": "包",
+	"pack-tree.options.count_depth": "包的计数",
+	"pack-tree.options.count_depth.all": "所有层级",
+	"pack-tree.options.count_depth.direct": "仅直接包含"
 }
