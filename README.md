@@ -137,6 +137,8 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 ## Po polsku
 
+*[In English above.](#user-content-pack-tree)*
+
 Mały mod do Minecrafta 26.3 (Fabric, Quilt, NeoForge i Forge), który porządkuje ekran paczek
 zasobów: klikasz **Edytuj grupy**, zaznaczasz kilka paczek, potwierdzasz i trafiają do folderu,
 który można otwierać i zamykać, jak w drzewie. Przydaje się przy wielu dodatkach do jednej paczki,
