@@ -10,6 +10,10 @@ them in stay exactly the same.
 
 <p><img src="common/src/main/resources/assets/pack-tree/icon.png" width="160" alt="Pack Tree icon"></p>
 
+![The resource pack screen with the Fresh Animations and Small Tweaks folders open and an Extensions folder closed](screenshots/packs.png)
+
+The screenshot is from a clean profile: only this mod and Fabric API, with a few resource packs to group.
+
 ## How it works
 
 - **Three buttons sit right of the search box: Edit Groups (the bundle), Expand All and Collapse
@@ -140,6 +144,10 @@ np. rozszerzeniach Fresh Animations. Zmienia tylko wygląd listy: paczki i kolej
 je wczytuje, zostają dokładnie takie same.
 
 <p><img src="common/src/main/resources/assets/pack-tree/icon.png" width="160" alt="Ikona Pack Tree"></p>
+
+![Ekran paczek zasobów z otwartymi folderami Fresh Animations i Small Tweaks oraz zamkniętym folderem Extensions](screenshots/packs.png)
+
+Zrzut jest z czystego profilu: tylko ten mod i Fabric API, plus kilka paczek zasobów do pogrupowania.
 
 ### Jak to działa
 
