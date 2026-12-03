@@ -6,7 +6,7 @@ and close, like a tree view. Handy when you have many add-ons for one pack, such
 Animations extensions. It only changes how the list looks — the packs and the order the game loads
 them in stay exactly the same.
 
-*[Po polsku niżej.](#po-polsku)*
+*[Po polsku niżej.](#user-content-po-polsku)*
 
 <p><img src="common/src/main/resources/assets/pack-tree/icon.png" width="160" alt="Pack Tree icon"></p>
 
@@ -145,7 +145,7 @@ je wczytuje, zostają dokładnie takie same.
 
 <p><img src="common/src/main/resources/assets/pack-tree/icon.png" width="160" alt="Ikona Pack Tree"></p>
 
-![Ekran paczek zasobów z otwartymi folderami Fresh Animations i Small Tweaks oraz zamkniętym folderem Extensions](screenshots/packs.png)
+![Ekran paczek zasobów z otwartymi folderami Fresh Animations i Drobne poprawki oraz zamkniętym folderem Rozszerzenia](screenshots/packs-pl.png)
 
 Zrzut jest z czystego profilu: tylko ten mod i Fabric API, plus kilka paczek zasobów do pogrupowania.
 
