@@ -136,47 +136,130 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 Mały mod do Minecrafta 26.3 (Fabric, Quilt, NeoForge i Forge), który porządkuje ekran paczek
 zasobów: klikasz **Edytuj grupy**, zaznaczasz kilka paczek, potwierdzasz i trafiają do folderu,
 który można otwierać i zamykać, jak w drzewie. Przydaje się przy wielu dodatkach do jednej paczki,
-np. rozszerzeniach Fresh Animations. Zmienia tylko wygląd listy — paczki i kolejność, w jakiej gra
+np. rozszerzeniach Fresh Animations. Zmienia tylko wygląd listy: paczki i kolejność, w jakiej gra
 je wczytuje, zostają dokładnie takie same.
 
-- **Obok wyszukiwarki są trzy przyciski: Edytuj grupy (woreczek), Rozwiń wszystkie i Zwiń wszystkie.**
-- **Edytuj grupy pokazuje ptaszki na ikonach włączonych paczek** (lista Wybrane, bo tam liczy się
-  kolejność). Zaznacz co najmniej dwie paczki (ptaszek na folderze zaznacza wszystkie jego paczki),
-  potem zielony ptaszek u góry i nazwa folderu. Czerwony krzyżyk albo Esc anuluje. Ptaszek jest po
-  lewej, więc przyciski innych modów z prawej strony wiersza (np. ustawienia Respackopts) dalej
-  działają.
+<p><img src="common/src/main/resources/assets/pack-tree/icon.png" width="160" alt="Ikona Pack Tree"></p>
+
+### Jak to działa
+
+- **Z prawej strony wyszukiwarki są trzy przyciski: Edytuj grupy (woreczek), Rozwiń wszystkie i
+  Zwiń wszystkie.**
+- **Edytuj grupy stawia pole wyboru na ikonie każdej włączonej paczki** (lista Wybrane, bo tam liczy
+  się kolejność). Zaznacz co najmniej dwie paczki (pole wyboru na folderze zaznacza wszystkie jego
+  paczki), potem kliknij zielony ptaszek i nazwij folder. Nazwa na start to to, co nazwy
+  zaznaczonych paczek mają wspólnego. Czerwony krzyżyk albo Esc anuluje. Pole wyboru jest po lewej,
+  więc przyciski, które inne mody dodają na prawym końcu wiersza, np. przycisk ustawień Respackopts,
+  dalej działają.
 - **Grupy są tylko w liście Wybrane.** Wyłączona paczka wychodzi ze swojej grupy, a lista Dostępne
-  wygląda jak w zwykłej grze. Przed każdą zmianą poprzedni `config/pack-tree.json` zostaje jako
-  `pack-tree.json.bak`.
-- **Ustawienia** (Mod Menu albo lista modów → Pack Tree → przycisk ustawień): ikony grup (stos, siatka 2 × 2
-  albo pierwsza paczka), liczba ikon w stosie (2–5), licznik (paczki i grupy, same paczki albo wyłączony)
-  i liczenie paczek (wszystkie poziomy albo tylko bezpośrednio).
-- **Grupy mogą być w grupach.** Zaznacz całe grupy (ich ptaszkiem) i kliknij zielony ptaszek: trafią do
-  nowej grupy, każda ze swoimi paczkami, stanem i nazwą.
-  Liczba po prawej to paczki w środku (na wszystkich poziomach), a mały woreczek z drugą liczbą
-  pokazuje, ile grup jest bezpośrednio w środku.
-- **W edycji grupa po najechaniu pokazuje piórko i ×:** piórko zmienia nazwę grupy, × ją
-  usuwa (paczki zostają na miejscu). Grupy dalej się zwijają i rozwijają podczas edycji. Rozwiń
-  i Zwiń wszystkie są szare, dopóki nie ma żadnej grupy.
+  zostaje jak w zwykłej grze. Przed każdą zmianą poprzedni `config/pack-tree.json` zostaje zapisany
+  jako `pack-tree.json.bak`.
+- **Grupy mogą być w grupach.** Zaznacz całe grupy (ich polem wyboru) i kliknij zielony ptaszek:
+  trafią do nowej grupy, każda ze swoimi paczkami, stanem otwarcia i nazwą. Liczba po prawej to
+  paczki w środku (na wszystkich poziomach); mały woreczek z drugą liczbą pokazuje, ile grup jest
+  bezpośrednio w środku.
+- **W trakcie edycji grupa pod kursorem pokazuje piórko i ×:** piórko zmienia nazwę grupy, × ją
+  usuwa (paczki zostają na swoich miejscach). Grupy dalej się otwierają i zamykają w trakcie edycji.
+  Rozwiń wszystkie i Zwiń wszystkie są szare, dopóki nie ma żadnej grupy.
 - **Strzałki w górę i w dół działają po drzewie.** Paczka albo grupa przeskakuje sąsiednią paczkę
-  albo zamkniętą grupę i wchodzi do sąsiedniej otwartej grupy. Z pierwszego (w górę) albo ostatniego
-  (w dół) miejsca w grupie wychodzi na sam wierzch, bez grupy, omijając resztę zewnętrznej grupy;
-  grupa, która zostanie pusta, znika. Grupa ma swoje strzałki na ikonie po najechaniu. Wejście do
-  grupy nigdy nie zmienia prawdziwej kolejności.
-- **Folder obejmuje tylko paczki, które już stoją obok siebie.** Gdy między nimi jest inna paczka,
-  powstają dwa foldery o tej samej nazwie, więc drzewo czytane od góry zawsze daje prawdziwą kolejność.
-- **Kliknięcie w wiersz folderu otwiera go albo zamyka**; z klawiatury Enter lub Spacja, ← zamyka,
-  → otwiera. Foldery zapisują się w `config/pack-tree.json`, ich stan w `config/pack-tree-expanded.json`.
-- **Przyciski są przetłumaczone na główne języki gry** (ok. 60), ze słowami samego Minecrafta tam,
-  gdzie je ma (np. Anuluj, Gotowe); pozostałe języki pokazują angielski.
-- **Folder z paczką, którą właśnie włączono, wyłączono albo przesunięto, otwiera się sam**, a przy
-  wyszukiwaniu otwarte są foldery z pasującymi paczkami.
+  albo zamkniętą grupę i wchodzi do sąsiedniej otwartej grupy. Z pierwszego wiersza grupy (w górę)
+  albo ostatniego (w dół) wychodzi na najwyższy poziom, mijając resztę zewnętrznej grupy, żeby żadna
+  grupa się nie rozdzieliła; grupa, która zostanie pusta, znika. Najedź na ikonę grupy, żeby
+  zobaczyć jej własne strzałki. Wejście do grupy nigdy nie zmienia prawdziwej kolejności.
+- **Folder obejmuje tylko paczki, które już stoją obok siebie.** Gdy między dwiema paczkami tego
+  samego folderu stoi inna paczka, powstają dwa foldery o tej samej nazwie. Dzięki temu drzewo
+  czytane od góry do dołu zawsze daje prawdziwą kolejność, a przesuwanie paczek działa tak samo jak
+  w zwykłej grze.
+- **Kliknięcie w wiersz folderu otwiera go albo zamyka.** Z klawiatury: Enter albo Spacja, ←
+  zamyka, → otwiera. Foldery pamiętają swój stan w `config/pack-tree-expanded.json`.
+- **Paczka, którą właśnie włączono, wyłączono albo przesunięto, zostaje na widoku:** jej folder
+  otwiera się sam.
+- **Gdy piszesz w wyszukiwarce, foldery z pasującymi paczkami są otwarte.**
 
-Instalacja: profil Minecraft 26.3 z Fabric Loaderem (0.19.5+), Quilt Loaderem (0.30.2+), NeoForge
-(26.3.0.118+) albo Forge (26.3-66.1.9+), plik `.jar` dla swojego loadera z
-[Releases](https://github.com/EnderNoch/Pack-Tree/releases) do folderu `mods` (Quilt bierze jar
-Fabrica). Fabric API nie jest potrzebne, mod działa tylko po stronie klienta, a po aktualizacji Minecrafta lista w razie czego
-wraca do wyglądu vanilli zamiast wysypać grę.
+### Instalacja
 
-Licencja MIT. To nie jest oficjalny produkt Minecraft; nie jest zatwierdzony przez Mojang ani
-Microsoft ani z nimi powiązany.
+1. Przygotuj profil Minecraft 26.3 z jednym z tych loaderów:
+
+   | Loader | Wersja | Plik jar |
+   | --- | --- | --- |
+   | [Fabric Loader](https://fabricmc.net/use/) | 0.19.5 lub nowsza | `pack-tree-fabric-1.0.0.jar` |
+   | [Quilt Loader](https://quiltmc.org/install/) | 0.30.2 lub nowsza | `pack-tree-fabric-1.0.0.jar` (Quilt uruchamia mody Fabric) |
+   | [NeoForge](https://neoforged.net/) | 26.3.0.118 lub nowsza | `pack-tree-neoforge-1.0.0.jar` |
+   | [Forge](https://files.minecraftforge.net/) | 26.3-66.1.9 lub nowsza | `pack-tree-forge-1.0.0.jar` |
+
+2. Pobierz plik jar dla swojego loadera z [Releases](https://github.com/EnderNoch/Pack-Tree/releases)
+   i wrzuć go do folderu `mods` profilu.
+3. Uruchom grę i otwórz Opcje → Paczki zasobów.
+
+### Ustawienia
+
+W grze: Mod Menu (Fabric, Quilt) albo lista modów (NeoForge, Forge), Pack Tree, przycisk ustawień.
+**Ikony grup**: Stos (pierwsze paczki rozłożone wachlarzem), Siatka (2 × 2) albo Pierwsza paczka;
+**Ikony w stosie**: 2–5; **Licznik**: Paczki i grupy, Paczki albo Wył.; **Liczenie paczek**:
+Wszystkie poziomy albo Tylko bezpośrednio. One też zapisują się w `config/pack-tree.json`.
+
+Foldery zapisują się w `config/pack-tree.json`, który jest czytany od nowa przy każdej zmianie,
+nawet przy włączonej grze. Można tam też ręcznie pisać reguły:
+
+```json
+{
+  "autoGroup": false,
+  "minGroupSize": 2,
+  "groups": [
+    {
+      "name": "Fresh Animations",
+      "packs": ["FreshAnimations*"]
+    },
+    {
+      "name": "Extensions",
+      "packs": ["FA+*"],
+      "parent": "Fresh Animations"
+    }
+  ]
+}
+```
+
+- **`groups`**: nazwane foldery. Każdy wpis w `packs` jest porównywany z id paczki, jej nazwą i
+  nazwą pliku; `*` to dowolny tekst, `?` jeden znak, wielkość liter nie ma znaczenia. Edytuj grupy
+  zapisuje dokładne id paczek. Paczka trafia do pierwszego folderu, który do niej pasuje.
+- **`parent`**: grupa, w której stoi dana grupa; pomiń to pole dla grupy na najwyższym poziomie.
+- **`autoGroup`**: grupuje też paczki, których nazwy zaczynają się od tego samego słowa, bez
+  reguły. Domyślnie wyłączone.
+- **`minGroupSize`**: najmniejsza liczba paczek obok siebie, z której powstaje folder (co najmniej 2).
+
+### Dobrze wiedzieć
+
+- **Nie są potrzebne żadne mody-biblioteki.** Fabric API nie jest potrzebne ani na Fabricu, ani na
+  Quilcie; mod używa tylko samego loadera.
+- **Na NeoForge i Forge id moda to `pack_tree`**, bo te loadery nie pozwalają na `-` w id moda.
+  Pliki ustawień to na każdym loaderze ten sam `config/pack-tree.json`.
+- **Działa też dla paczek danych**, bo mają ten sam ekran.
+- **Przyciski są przetłumaczone na główne języki gry** (ok. 60, generowane przez
+  `tools/make_lang.py`), ze słowami samego Minecrafta tam, gdzie je ma, np. Anuluj i Gotowe;
+  pozostałe języki pokazują angielski.
+- **Tylko po stronie klienta.** Serwery go nie potrzebują i go nie zauważają.
+- **Przyszła aktualizacja Minecrafta nie wysypie przez niego gry.** Jeśli Mojang zmieni ekran
+  paczek, lista po prostu wraca do wyglądu vanilli, dopóki mod nie dostanie aktualizacji.
+
+### Budowanie
+
+Gradle potrzebuje do startu JDK 17 albo nowszego, a JDK 25 do budowania pobiera sam:
+
+```
+./gradlew build
+```
+
+Po jednym pliku jar na loader ląduje w `fabric/build/libs/`, `neoforge/build/libs/` i
+`forge/build/libs/`. Układ jest jak w
+[MultiLoader-Template](https://github.com/jaredlll08/MultiLoader-Template): cały kod, mixiny, pliki
+językowe i ikona są w `common/`, kompilowanym na zwykłym Minecrafcie; każdy moduł loadera dokłada
+tylko swoje metadane i klasę z jedną metodą, która mówi kodowi, gdzie jest folder ustawień
+(`PackTreePlatform`). `fabric/` używa Fabric Loom, `neoforge/` NeoForge ModDevGradle, a `forge/`
+ForgeGradle 7. Wersje są w `gradle.properties`.
+
+### Licencja
+
+MIT, zobacz [LICENSE](LICENSE).
+
+To nie jest oficjalny produkt Minecraft. Nie jest zatwierdzony przez Mojang ani Microsoft ani z
+nimi powiązany.
