@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "分组 %s，%s 个包，已折叠",
 	"pack-tree.edit_groups": "编辑分组",
 	"pack-tree.rename": "重命名分组",
+	"pack-tree.options.move_outside_editing": "编辑外移动（实验性）",
+	"pack-tree.options.move_outside_editing.tooltip": "实验性：在“编辑分组”之外也能用箭头移动包和分组。",
 	"pack-tree.options.icons": "分组图标",
 	"pack-tree.options.icons.stack": "堆叠",
 	"pack-tree.options.icons.grid": "网格",

@@ -102,6 +102,12 @@ public final class PackGrouping {
 		return title == null ? "" : title.strip();
 	}
 
+	/** The groups a pack is in, outermost first (empty when it is in none, automatic groups not counted). */
+	public static List<String> groupsOf(PackSelectionModel.Entry entry) {
+		Placement placement = placementOf(entry, PackTreeConfig.groups(), false);
+		return placement.chain() == null ? List.of() : placement.chain();
+	}
+
 	private static Placement placementOf(PackSelectionModel.Entry entry, List<PackTreeConfig.CompiledGroup> rules, boolean autoGroup) {
 		String title = title(entry);
 		String id = entry.getId();

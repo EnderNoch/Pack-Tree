@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Grupa %s, paketa: %s, sažeta",
 	"pack-tree.edit_groups": "Uredi grupe",
 	"pack-tree.rename": "Preimenuj grupu",
+	"pack-tree.options.move_outside_editing": "Pomicanje izvan uređivanja (eksp.)",
+	"pack-tree.options.move_outside_editing.tooltip": "Eksperimentalno: strelice pomiču pakete i grupe i izvan Uredi grupe.",
 	"pack-tree.options.icons": "Ikone grupa",
 	"pack-tree.options.icons.stack": "Hrpa",
 	"pack-tree.options.icons.grid": "Mreža",

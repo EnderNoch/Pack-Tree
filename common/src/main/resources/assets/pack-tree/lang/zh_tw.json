@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "群組 %s，%s 個包，已收合",
 	"pack-tree.edit_groups": "編輯群組",
 	"pack-tree.rename": "重新命名群組",
+	"pack-tree.options.move_outside_editing": "編輯外移動（實驗性）",
+	"pack-tree.options.move_outside_editing.tooltip": "實驗性：在「編輯群組」之外也能用箭頭移動包與群組。",
 	"pack-tree.options.icons": "群組圖示",
 	"pack-tree.options.icons.stack": "堆疊",
 	"pack-tree.options.icons.grid": "格狀",

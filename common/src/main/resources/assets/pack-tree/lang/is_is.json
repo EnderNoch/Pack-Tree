@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Hópur %s, %s pakkar, samanfelldur",
 	"pack-tree.edit_groups": "Breyta hópum",
 	"pack-tree.rename": "Endurnefna hóp",
+	"pack-tree.options.move_outside_editing": "Færa utan breytinga (tilraun)",
+	"pack-tree.options.move_outside_editing.tooltip": "Tilraun: örvarnar færa pakka og hópa líka utan Breyta hópum.",
 	"pack-tree.options.icons": "Hópatákn",
 	"pack-tree.options.icons.stack": "Stafli",
 	"pack-tree.options.icons.grid": "Rist",

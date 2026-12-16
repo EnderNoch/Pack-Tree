@@ -8,7 +8,7 @@ import net.minecraft.client.gui.screens.packs.PackSelectionModel;
 import net.minecraft.client.gui.screens.packs.TransferableSelectionList;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.input.MouseButtonEvent;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 
@@ -22,6 +22,7 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 	private static final int REMOVE_WIDTH = 14;
 	private static final int STACK_STEP = 10;
 	private static final int RENAME_WIDTH = 18;
+	private static final int MOVE_WIDTH = 13;
 	/** The game's feather item stands for renaming. */
 	private static final Identifier RENAME_ICON = Identifier.withDefaultNamespace("textures/item/feather.png");
 	/** The feather is drawn about this many GUI pixels big (whole screen pixels per texel), near the size of the ×. */
@@ -108,10 +109,19 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 			&& mouseY >= this.getY() && mouseY < this.getY() + this.getHeight();
 	}
 
-	/** Outside editing, the group's icon holds up / down arrows (like a pack's), each half of it. */
-	private boolean overIcon(double mouseX, double mouseY) {
-		return !this.editing && this.fromRule && mouseX >= this.iconX() && mouseX < this.iconX() + ICON
-			&& mouseY >= this.iconY() && mouseY < this.iconY() + ICON;
+	/**
+	 * While editing, left of the feather: the up and down arrows that move the whole group (top half up, bottom half
+	 * down). They are not on the group's icon any more: a click there meant to open the group used to move it.
+	 * Returns 1 for up, -1 for down, 0 when not over them.
+	 */
+	private int overMove(double mouseX, double mouseY) {
+		int right = this.getX() + this.getWidth() - REMOVE_WIDTH - RENAME_WIDTH;
+		boolean shown = this.editing || PackTreeConfig.settings().moveOutsideEditing;
+		if (!shown || !this.fromRule || mouseX < right - MOVE_WIDTH || mouseX >= right
+			|| mouseY < this.getY() || mouseY >= this.getY() + this.getHeight()) {
+			return 0;
+		}
+		return mouseY < this.getY() + this.getHeight() / 2 ? 1 : -1;
 	}
 
 	private static final Identifier MOVE_UP = Identifier.withDefaultNamespace("server_list/move_up");
@@ -138,7 +148,9 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 	}
 
 	@Override
-	public void extractContent(GuiGraphicsExtractor graphics, int mouseX, int mouseY, boolean hovered, float a) {
+	public void extractContent(GuiGraphicsExtractor graphics, boolean hovered) {
+		int mouseX = graphics.mouseX();
+		int mouseY = graphics.mouseY();
 		Font font = Minecraft.getInstance().font;
 		int left = this.left();
 		int right = this.getX() + this.getWidth();
@@ -176,7 +188,7 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 			for (int i = 0; i < shownIcons; i++) {
 				int x = iconX + (i % 2) * half;
 				int y = shownIcons == 2 ? iconY + half / 2 : iconY + (i / 2) * half;
-				graphics.blit(RenderPipelines.GUI_TEXTURED, this.packs.get(i).getIconTexture(), x, y, 0.0F, 0.0F, half, half, 32, 32, 32, 32);
+				graphics.blit(GuiPipeline.TEXTURED, this.packs.get(i).getIconTexture(), x, y, 0.0F, 0.0F, half, half, 32, 32, 32, 32);
 			}
 		} else {
 			int iconCount = this.stackCount();
@@ -185,26 +197,7 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 				if (iconCount > 1) {
 					graphics.fill(x - 1, iconY - 1, x + ICON + 1, iconY + ICON + 1, 0xFF1A1A1A);
 				}
-				graphics.blit(RenderPipelines.GUI_TEXTURED, this.packs.get(i).getIconTexture(), x, iconY, 0.0F, 0.0F, ICON, ICON, 32, 32, 32, 32);
-			}
-		}
-		if (!this.editing && this.fromRule && hovered) {
-			// The vanilla move arrows (server list sprites, at their own size), as on a pack's icon.
-			PackTreeList tree = (PackTreeList) this.list;
-			boolean canUp = tree.packtree$canMoveGroup(this.name, true);
-			boolean canDown = tree.packtree$canMoveGroup(this.name, false);
-			if (canUp || canDown) {
-				graphics.fill(iconX, iconY, iconX + ICON, iconY + ICON, 0xA0909090);
-				boolean over = this.overIcon(mouseX, mouseY);
-				boolean top = mouseY < iconY + ICON / 2;
-				if (canUp) {
-					graphics.blitSprite(RenderPipelines.GUI_TEXTURED, over && top ? MOVE_UP_HIGHLIGHTED : MOVE_UP, 32, 32, 3, 5,
-						iconX + 2, iconY, 11, 7);
-				}
-				if (canDown) {
-					graphics.blitSprite(RenderPipelines.GUI_TEXTURED, over && !top ? MOVE_DOWN_HIGHLIGHTED : MOVE_DOWN, 32, 32, 3, 20,
-						iconX + 2, iconY + ICON - 7, 11, 7);
-				}
+				graphics.blit(GuiPipeline.TEXTURED, this.packs.get(i).getIconTexture(), x, iconY, 0.0F, 0.0F, ICON, ICON, 32, 32, 32, 32);
 			}
 		}
 		if (this.editing) {
@@ -242,6 +235,33 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 			}
 			PackTreeIcons.texture(graphics, RENAME_ICON, 16, renameX, middle - RENAME_WIDTH / 2, RENAME_WIDTH, RENAME_SIZE);
 			countX = renameX;
+			// The vanilla move arrows (server list sprites, at their own size), stacked, for the whole group.
+			PackTreeList tree = (PackTreeList) this.list;
+			int moveX = renameX - MOVE_WIDTH + 1;
+			int over = this.overMove(mouseX, mouseY);
+			if (tree.packtree$canMoveGroup(this.name, true)) {
+				graphics.blitSprite(GuiPipeline.TEXTURED, over == 1 ? MOVE_UP_HIGHLIGHTED : MOVE_UP, 32, 32, 3, 5,
+					moveX, middle - 8, 11, 7);
+			}
+			if (tree.packtree$canMoveGroup(this.name, false)) {
+				graphics.blitSprite(GuiPipeline.TEXTURED, over == -1 ? MOVE_DOWN_HIGHLIGHTED : MOVE_DOWN, 32, 32, 3, 20,
+					moveX, middle + 1, 11, 7);
+			}
+			countX = moveX - 1;
+		} else if (hovered && this.fromRule && settings.moveOutsideEditing) {
+			// Experimental: the group's move arrows outside edit mode, at the same place as while editing.
+			PackTreeList tree = (PackTreeList) this.list;
+			int moveX = right - REMOVE_WIDTH - RENAME_WIDTH - MOVE_WIDTH + 1;
+			int over = this.overMove(mouseX, mouseY);
+			if (tree.packtree$canMoveGroup(this.name, true)) {
+				graphics.blitSprite(GuiPipeline.TEXTURED, over == 1 ? MOVE_UP_HIGHLIGHTED : MOVE_UP, 32, 32, 3, 5,
+					moveX, middle - 8, 11, 7);
+			}
+			if (tree.packtree$canMoveGroup(this.name, false)) {
+				graphics.blitSprite(GuiPipeline.TEXTURED, over == -1 ? MOVE_DOWN_HIGHLIGHTED : MOVE_DOWN, 32, 32, 3, 20,
+					moveX, middle + 1, 11, 7);
+			}
+			countX = moveX - 1;
 		} else {
 			graphics.text(font, count, countX, middle - 4, GRAY, true);
 			if ("both".equals(counter) && this.subgroups > 0) {
@@ -276,13 +296,13 @@ public class FolderEntry extends TransferableSelectionList.Entry {
 			((PackTreeList) this.list).packtree$ungroup(this.name);
 			return true;
 		}
-		if (this.overIcon(event.x(), event.y())) {
-			boolean up = event.y() < this.iconY() + ICON / 2;
+		int move = this.overMove(event.x(), event.y());
+		if (move != 0) {
 			PackTreeList tree = (PackTreeList) this.list;
-			if (tree.packtree$canMoveGroup(this.name, up)) {
-				tree.packtree$moveGroup(this.name, up);
-				return true;
+			if (tree.packtree$canMoveGroup(this.name, move == 1)) {
+				tree.packtree$moveGroup(this.name, move == 1);
 			}
+			return true;
 		}
 		if (this.overRename(event.x(), event.y())) {
 			((PackTreeList) this.list).packtree$rename(this.name);

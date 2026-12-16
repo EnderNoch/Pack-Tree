@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Grupo %s, %s paquetes, pregado",
 	"pack-tree.edit_groups": "Editar grupos",
 	"pack-tree.rename": "Renomear grupo",
+	"pack-tree.options.move_outside_editing": "Mover fóra da edición (experimental)",
+	"pack-tree.options.move_outside_editing.tooltip": "Experimental: as frechas tamén moven paquetes e grupos fóra de Editar grupos.",
 	"pack-tree.options.icons": "Iconas dos grupos",
 	"pack-tree.options.icons.stack": "Morea",
 	"pack-tree.options.icons.grid": "Grella",

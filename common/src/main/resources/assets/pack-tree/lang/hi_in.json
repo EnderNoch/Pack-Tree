@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "समूह %s, %s पैक, समेटा हुआ",
 	"pack-tree.edit_groups": "समूह संपादित करें",
 	"pack-tree.rename": "समूह का नाम बदलें",
+	"pack-tree.options.move_outside_editing": "संपादन के बाहर खिसकाएँ (प्रायोगिक)",
+	"pack-tree.options.move_outside_editing.tooltip": "प्रायोगिक: तीर समूह संपादन के बाहर भी पैक और समूह खिसकाते हैं।",
 	"pack-tree.options.icons": "समूह आइकन",
 	"pack-tree.options.icons.stack": "ढेर",
 	"pack-tree.options.icons.grid": "ग्रिड",

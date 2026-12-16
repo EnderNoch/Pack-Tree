@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "%s csoport, %s csomag, összecsukva",
 	"pack-tree.edit_groups": "Csoportok szerkesztése",
 	"pack-tree.rename": "Csoport átnevezése",
+	"pack-tree.options.move_outside_editing": "Mozgatás szerkesztésen kívül (kísérleti)",
+	"pack-tree.options.move_outside_editing.tooltip": "Kísérleti: a nyilak a Csoportok szerkesztésén kívül is mozgatják a csomagokat és csoportokat.",
 	"pack-tree.options.icons": "Csoportikonok",
 	"pack-tree.options.icons.stack": "Halom",
 	"pack-tree.options.icons.grid": "Rács",

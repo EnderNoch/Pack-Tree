@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "กลุ่ม %s, %s แพ็ก, ยุบอยู่",
 	"pack-tree.edit_groups": "แก้ไขกลุ่ม",
 	"pack-tree.rename": "เปลี่ยนชื่อกลุ่ม",
+	"pack-tree.options.move_outside_editing": "ย้ายนอกโหมดแก้ไข (ทดลอง)",
+	"pack-tree.options.move_outside_editing.tooltip": "ทดลอง: ลูกศรย้ายแพ็กและกลุ่มได้แม้อยู่นอกโหมดแก้ไขกลุ่ม",
 	"pack-tree.options.icons": "ไอคอนกลุ่ม",
 	"pack-tree.options.icons.stack": "ซ้อน",
 	"pack-tree.options.icons.grid": "ตาราง",

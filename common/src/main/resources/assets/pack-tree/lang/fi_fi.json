@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Ryhmä %s, %s pakettia, kutistettu",
 	"pack-tree.edit_groups": "Muokkaa ryhmiä",
 	"pack-tree.rename": "Nimeä ryhmä uudelleen",
+	"pack-tree.options.move_outside_editing": "Siirto muokkauksen ulkopuolella (kokeellinen)",
+	"pack-tree.options.move_outside_editing.tooltip": "Kokeellinen: nuolet siirtävät paketteja ja ryhmiä myös Muokkaa ryhmiä -tilan ulkopuolella.",
 	"pack-tree.options.icons": "Ryhmien kuvakkeet",
 	"pack-tree.options.icons.stack": "Pino",
 	"pack-tree.options.icons.grid": "Ruudukko",

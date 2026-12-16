@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Grupo %s, %s pack, nakatiklop",
 	"pack-tree.edit_groups": "I-edit ang mga Grupo",
 	"pack-tree.rename": "Palitan ang Pangalan ng Grupo",
+	"pack-tree.options.move_outside_editing": "Ilipat sa Labas ng Pag-edit (Eksperimental)",
+	"pack-tree.options.move_outside_editing.tooltip": "Eksperimental: inililipat din ng mga arrow ang pack at grupo sa labas ng I-edit ang mga Grupo.",
 	"pack-tree.options.icons": "Mga Icon ng Grupo",
 	"pack-tree.options.icons.stack": "Patong",
 	"pack-tree.options.icons.grid": "Grid",

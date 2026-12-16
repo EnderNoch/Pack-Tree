@@ -49,6 +49,8 @@ public final class PackTreeConfig {
 		public String counter = "both";
 		/** Count the packs on every level inside (true) or only those directly in the group (false). */
 		public boolean countAllLevels = true;
+		/** Experimental: the up / down arrows also work outside edit mode (normally moving is done in edit mode). */
+		public boolean moveOutsideEditing = false;
 		/** A folder is only made for at least this many packs in a row. */
 		public int minGroupSize = 2;
 		/**
@@ -208,6 +210,63 @@ public final class PackTreeConfig {
 				|| (rule.packs == null || rule.packs.isEmpty())
 				&& current.groups.stream().noneMatch(other -> other != null && rule.name.trim().equalsIgnoreCase(other.parent)));
 		}
+	}
+
+	/**
+	 * A pack updated to a new version (e.g. by the Modrinth App) has a new file name, so it would fall out of its
+	 * group. For every pack in {@code present} that no group lists, find a group entry for the same pack without its
+	 * version number whose file is not in {@code present} any more, and swap it for the new file name.
+	 * Returns true when something changed.
+	 */
+	public static synchronized boolean adoptNewVersions(List<String> present) {
+		Settings current = settings();
+		java.util.Set<String> presentLower = new java.util.HashSet<>();
+		for (String id : present) {
+			presentLower.add(lower(id));
+		}
+		boolean changed = false;
+		for (String id : present) {
+			boolean listed = current.groups.stream().anyMatch(rule -> rule != null && rule.packs != null
+				&& rule.packs.stream().anyMatch(pattern -> pattern.equalsIgnoreCase(id)));
+			if (listed) {
+				continue;
+			}
+			String base = withoutVersion(id);
+			if (base.isEmpty()) {
+				continue;
+			}
+			outer:
+			for (GroupRule rule : current.groups) {
+				if (rule == null || rule.packs == null) {
+					continue;
+				}
+				for (int i = 0; i < rule.packs.size(); i++) {
+					String old = rule.packs.get(i);
+					if (!presentLower.contains(lower(old)) && !old.contains("*") && withoutVersion(old).equals(base)) {
+						rule.packs = new ArrayList<>(rule.packs);
+						rule.packs.set(i, id);
+						changed = true;
+						break outer;
+					}
+				}
+			}
+		}
+		if (changed) {
+			save(current);
+		}
+		return changed;
+	}
+
+	/** A pack id without its folder prefix, extension and version numbers, e.g. "enchantment glows". */
+	static String withoutVersion(String id) {
+		String name = lower(id.substring(id.lastIndexOf('/') + 1));
+		if (name.endsWith(".zip")) {
+			name = name.substring(0, name.length() - 4);
+		}
+		// Version numbers like v1.12.2, 1.10.1, mc1.20.2-26.3 or _26.1+, with what separates them.
+		name = name.replaceAll("(?i)[\\s_+\\-]*(mc|v)?\\d+(\\.\\d+)+\\+?", "");
+		name = name.replaceAll("[\\s_\\-]+$", "");
+		return name.strip();
 	}
 
 	/** Writes the current settings (the options screen changes them in place). */

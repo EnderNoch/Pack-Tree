@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Grupul %s, %s pachete, restrâns",
 	"pack-tree.edit_groups": "Editează grupurile",
 	"pack-tree.rename": "Redenumește grupul",
+	"pack-tree.options.move_outside_editing": "Mutare în afara editării (experimental)",
+	"pack-tree.options.move_outside_editing.tooltip": "Experimental: săgețile mută pachetele și grupurile și în afara Editează grupurile.",
 	"pack-tree.options.icons": "Pictogramele grupurilor",
 	"pack-tree.options.icons.stack": "Teanc",
 	"pack-tree.options.icons.grid": "Grilă",

@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Group %s, %s packs, collapsed",
 	"pack-tree.edit_groups": "Edit Groups",
 	"pack-tree.rename": "Rename Group",
+	"pack-tree.options.move_outside_editing": "Move Outside Editing (Experimental)",
+	"pack-tree.options.move_outside_editing.tooltip": "Experimental: the up and down arrows also move packs and groups outside Edit Groups. Off: moving is done in Edit Groups.",
 	"pack-tree.options.icons": "Group Icons",
 	"pack-tree.options.icons.stack": "Stack",
 	"pack-tree.options.icons.grid": "Grid",

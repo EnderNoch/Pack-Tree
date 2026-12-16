@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Grupė %s, paketų: %s, suskleista",
 	"pack-tree.edit_groups": "Redaguoti grupes",
 	"pack-tree.rename": "Pervadinti grupę",
+	"pack-tree.options.move_outside_editing": "Perkėlimas ne redagavimo metu (eksp.)",
+	"pack-tree.options.move_outside_editing.tooltip": "Eksperimentinė: rodyklės perkelia paketus ir grupes ir ne Redaguoti grupes režime.",
 	"pack-tree.options.icons": "Grupių piktogramos",
 	"pack-tree.options.icons.stack": "Krūvelė",
 	"pack-tree.options.icons.grid": "Tinklelis",

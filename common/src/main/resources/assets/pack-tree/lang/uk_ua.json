@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Група %s, пакетів: %s, згорнута",
 	"pack-tree.edit_groups": "Редагувати групи",
 	"pack-tree.rename": "Перейменувати групу",
+	"pack-tree.options.move_outside_editing": "Переміщення поза редагуванням (експ.)",
+	"pack-tree.options.move_outside_editing.tooltip": "Експериментально: стрілки переміщують пакети й групи і поза «Редагувати групи».",
 	"pack-tree.options.icons": "Значки груп",
 	"pack-tree.options.icons.stack": "Стос",
 	"pack-tree.options.icons.grid": "Сітка",

@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "المجموعة %s، %s حزم، مطوية",
 	"pack-tree.edit_groups": "تعديل المجموعات",
 	"pack-tree.rename": "إعادة تسمية المجموعة",
+	"pack-tree.options.move_outside_editing": "النقل خارج التعديل (تجريبي)",
+	"pack-tree.options.move_outside_editing.tooltip": "تجريبي: تنقل الأسهم الحزم والمجموعات خارج تعديل المجموعات أيضًا.",
 	"pack-tree.options.icons": "أيقونات المجموعات",
 	"pack-tree.options.icons.stack": "كومة",
 	"pack-tree.options.icons.grid": "شبكة",

@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Grupp %s, %s paket, ihopfälld",
 	"pack-tree.edit_groups": "Redigera grupper",
 	"pack-tree.rename": "Byt namn på grupp",
+	"pack-tree.options.move_outside_editing": "Flytta utanför redigering (experimentell)",
+	"pack-tree.options.move_outside_editing.tooltip": "Experimentell: pilarna flyttar paket och grupper även utanför Redigera grupper.",
 	"pack-tree.options.icons": "Gruppikoner",
 	"pack-tree.options.icons.stack": "Hög",
 	"pack-tree.options.icons.grid": "Rutnät",

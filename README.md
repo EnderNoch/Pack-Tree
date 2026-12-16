@@ -1,6 +1,6 @@
 # Pack Tree
 
-A small mod for Minecraft 26.3 (Fabric, Quilt, NeoForge and Forge) that tidies up the resource pack
+A small mod for Minecraft 26.4 (Fabric, Quilt, NeoForge and Forge) that tidies up the resource pack
 screen: press **Edit Groups**, tick a few packs and confirm, and they go into a folder you can open
 and close, like a tree view. Handy when you have many add-ons for one pack, such as the Fresh
 Animations extensions. It only changes how the list looks — the packs and the order the game loads
@@ -26,6 +26,14 @@ The screenshot is from a clean profile: only this mod and Fabric API, with a few
 - **Groups live in the Selected list only.** A pack that is turned off leaves its group, and the
   Available list stays as in vanilla. Before each change the old `config/pack-tree.json` is kept as
   `pack-tree.json.bak`.
+- **A group always stays one block.** If its packs end up apart (a pack updated, added or turned
+  on in between), the screen pulls them back together where the group's first pack is, outer groups
+  first.
+- **Moving is done in Edit Groups.** There the right half of a pack's icon holds the up and down arrows,
+  and a group's arrows sit left of the feather. Outside editing a click only opens or closes a group;
+  the experimental option Move Outside Editing brings the arrows back there too.
+- **An updated pack stays in its group.** When the Modrinth App or you swap a pack for a new version,
+  its file name changes; the group keeps it by matching the name without the version number.
 - **Groups can hold groups.** Tick whole groups (with their checkbox) and press the green tick: they go
   inside the new group, each keeping its own packs, open/closed state and name.
   The number on the right is the packs inside (all levels); a small bundle and a second number
@@ -33,11 +41,11 @@ The screenshot is from a clean profile: only this mod and Fabric API, with a few
 - **While editing, a hovered group shows a feather and ×:** the feather renames the group, ×
   removes it (the packs stay where they are). Groups still open and close while editing. Expand
   All and Collapse All are greyed out while there are no groups.
-- **The up and down arrows follow the tree.** A pack or a group passes the pack or closed group
-  next to it and goes into an open group next to it. From the first row (up) or last row (down) of a
+- **The up and down arrows follow the tree.** A pack or a group passes the pack or closed group next
+  to it and goes into an open group next to it. From the first row (up) or last row (down) of a
   group it leaves for the top level, passing the rest of the outer group so no group gets split; a
-  group left empty is removed. Hover a group's icon for its own arrows. Going into a group never
-  changes the real order.
+  group left empty is removed. A group's own arrows show while editing, left of the feather. Going
+  into a group never changes the real order.
 - **A folder only holds packs that already stand next to each other.** If another pack sits between
   two packs of the same folder, you get two folders with the same name. So reading the tree from top
   to bottom always gives the real order, and moving packs works the same as in vanilla.
@@ -48,14 +56,14 @@ The screenshot is from a clean profile: only this mod and Fabric API, with a few
 
 ## Install
 
-1. Have a Minecraft 26.3 profile with one of these loaders:
+1. Have a Minecraft 26.4 profile with one of these loaders:
 
    | Loader | Version | Jar |
    | --- | --- | --- |
-   | [Fabric Loader](https://fabricmc.net/use/) | 0.19.5 or newer | `pack-tree-fabric-1.0.0.jar` |
-   | [Quilt Loader](https://quiltmc.org/install/) | 0.30.2 or newer | `pack-tree-fabric-1.0.0.jar` (Quilt runs Fabric mods) |
-   | [NeoForge](https://neoforged.net/) | 26.3.0.118 or newer | `pack-tree-neoforge-1.0.0.jar` |
-   | [Forge](https://files.minecraftforge.net/) | 26.3-66.1.9 or newer | `pack-tree-forge-1.0.0.jar` |
+   | [Fabric Loader](https://fabricmc.net/use/) | 0.20.1 or newer | `pack-tree-fabric-1.1.0.jar` |
+   | [Quilt Loader](https://quiltmc.org/install/) | 0.30.2 or newer | `pack-tree-fabric-1.1.0.jar` (Quilt runs Fabric mods) |
+   | [NeoForge](https://neoforged.net/) | 26.4.0.34-beta or newer | `pack-tree-neoforge-1.1.0.jar` |
+   | [Forge](https://files.minecraftforge.net/) | 26.4-67.0.5 or newer | `pack-tree-forge-1.1.0.jar` |
 
 2. Download the jar for your loader from [Releases](https://github.com/EnderNoch/Pack-Tree/releases)
    and put it in the profile's `mods` folder.
@@ -139,7 +147,7 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 *[In English above.](#user-content-pack-tree)*
 
-Mały mod do Minecrafta 26.3 (Fabric, Quilt, NeoForge i Forge), który porządkuje ekran paczek
+Mały mod do Minecrafta 26.4 (Fabric, Quilt, NeoForge i Forge), który porządkuje ekran paczek
 zasobów: klikasz **Edytuj grupy**, zaznaczasz kilka paczek, potwierdzasz i trafiają do folderu,
 który można otwierać i zamykać, jak w drzewie. Przydaje się przy wielu dodatkach do jednej paczki,
 np. rozszerzeniach Fresh Animations. Zmienia tylko wygląd listy: paczki i kolejność, w jakiej gra
@@ -164,6 +172,14 @@ Zrzut jest z czystego profilu: tylko ten mod i Fabric API, plus kilka paczek zas
 - **Grupy są tylko w liście Wybrane.** Wyłączona paczka wychodzi ze swojej grupy, a lista Dostępne
   zostaje jak w zwykłej grze. Przed każdą zmianą poprzedni `config/pack-tree.json` zostaje zapisany
   jako `pack-tree.json.bak`.
+- **Grupa zawsze jest jednym blokiem.** Gdy jej paczki się rozjadą (paczka zaktualizowana, dodana
+  albo włączona pomiędzy), ekran zbiera je z powrotem w miejscu pierwszej paczki grupy, najpierw
+  grupy zewnętrzne.
+- **Przesuwanie jest w Edytuj grupy.** Tam prawa połowa ikony paczki ma strzałki w górę i w dół,
+  a strzałki grupy są obok piórka. Poza edycją kliknięcie tylko otwiera i zamyka grupę; opcja
+  eksperymentalna Przesuwanie poza edycją przywraca tam strzałki.
+- **Zaktualizowana paczka zostaje w swojej grupie.** Gdy Modrinth App albo Ty podmienicie paczkę na
+  nową wersję, zmienia się nazwa pliku; grupa rozpoznaje ją po nazwie bez numeru wersji.
 - **Grupy mogą być w grupach.** Zaznacz całe grupy (ich polem wyboru) i kliknij zielony ptaszek:
   trafią do nowej grupy, każda ze swoimi paczkami, stanem otwarcia i nazwą. Liczba po prawej to
   paczki w środku (na wszystkich poziomach); mały woreczek z drugą liczbą pokazuje, ile grup jest
@@ -174,8 +190,8 @@ Zrzut jest z czystego profilu: tylko ten mod i Fabric API, plus kilka paczek zas
 - **Strzałki w górę i w dół działają po drzewie.** Paczka albo grupa przeskakuje sąsiednią paczkę
   albo zamkniętą grupę i wchodzi do sąsiedniej otwartej grupy. Z pierwszego wiersza grupy (w górę)
   albo ostatniego (w dół) wychodzi na najwyższy poziom, mijając resztę zewnętrznej grupy, żeby żadna
-  grupa się nie rozdzieliła; grupa, która zostanie pusta, znika. Najedź na ikonę grupy, żeby
-  zobaczyć jej własne strzałki. Wejście do grupy nigdy nie zmienia prawdziwej kolejności.
+  grupa się nie rozdzieliła; grupa, która zostanie pusta, znika. Grupa ma swoje strzałki w trybie
+  edycji, obok piórka. Wejście do grupy nigdy nie zmienia prawdziwej kolejności.
 - **Folder obejmuje tylko paczki, które już stoją obok siebie.** Gdy między dwiema paczkami tego
   samego folderu stoi inna paczka, powstają dwa foldery o tej samej nazwie. Dzięki temu drzewo
   czytane od góry do dołu zawsze daje prawdziwą kolejność, a przesuwanie paczek działa tak samo jak
@@ -188,14 +204,14 @@ Zrzut jest z czystego profilu: tylko ten mod i Fabric API, plus kilka paczek zas
 
 ### Instalacja
 
-1. Przygotuj profil Minecraft 26.3 z jednym z tych loaderów:
+1. Przygotuj profil Minecraft 26.4 z jednym z tych loaderów:
 
    | Loader | Wersja | Plik jar |
    | --- | --- | --- |
-   | [Fabric Loader](https://fabricmc.net/use/) | 0.19.5 lub nowsza | `pack-tree-fabric-1.0.0.jar` |
-   | [Quilt Loader](https://quiltmc.org/install/) | 0.30.2 lub nowsza | `pack-tree-fabric-1.0.0.jar` (Quilt uruchamia mody Fabric) |
-   | [NeoForge](https://neoforged.net/) | 26.3.0.118 lub nowsza | `pack-tree-neoforge-1.0.0.jar` |
-   | [Forge](https://files.minecraftforge.net/) | 26.3-66.1.9 lub nowsza | `pack-tree-forge-1.0.0.jar` |
+   | [Fabric Loader](https://fabricmc.net/use/) | 0.20.1 lub nowsza | `pack-tree-fabric-1.1.0.jar` |
+   | [Quilt Loader](https://quiltmc.org/install/) | 0.30.2 lub nowsza | `pack-tree-fabric-1.1.0.jar` (Quilt uruchamia mody Fabric) |
+   | [NeoForge](https://neoforged.net/) | 26.4.0.34-beta lub nowsza | `pack-tree-neoforge-1.1.0.jar` |
+   | [Forge](https://files.minecraftforge.net/) | 26.4-67.0.5 lub nowsza | `pack-tree-forge-1.1.0.jar` |
 
 2. Pobierz plik jar dla swojego loadera z [Releases](https://github.com/EnderNoch/Pack-Tree/releases)
    i wrzuć go do folderu `mods` profilu.

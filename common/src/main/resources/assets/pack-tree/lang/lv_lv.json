@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Grupa %s, pakas: %s, sakļauta",
 	"pack-tree.edit_groups": "Rediģēt grupas",
 	"pack-tree.rename": "Pārdēvēt grupu",
+	"pack-tree.options.move_outside_editing": "Pārvietošana ārpus rediģēšanas (eksp.)",
+	"pack-tree.options.move_outside_editing.tooltip": "Eksperimentāli: bultas pārvieto pakas un grupas arī ārpus Rediģēt grupas.",
 	"pack-tree.options.icons": "Grupu ikonas",
 	"pack-tree.options.icons.stack": "Kaudze",
 	"pack-tree.options.icons.grid": "Režģis",

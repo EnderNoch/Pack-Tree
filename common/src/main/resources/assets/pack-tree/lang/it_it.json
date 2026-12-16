@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Gruppo %s, %s pacchetti, compresso",
 	"pack-tree.edit_groups": "Modifica gruppi",
 	"pack-tree.rename": "Rinomina gruppo",
+	"pack-tree.options.move_outside_editing": "Sposta fuori dalla modifica (sperimentale)",
+	"pack-tree.options.move_outside_editing.tooltip": "Sperimentale: le frecce spostano pacchetti e gruppi anche fuori da Modifica gruppi.",
 	"pack-tree.options.icons": "Icone dei gruppi",
 	"pack-tree.options.icons.stack": "Pila",
 	"pack-tree.options.icons.grid": "Griglia",

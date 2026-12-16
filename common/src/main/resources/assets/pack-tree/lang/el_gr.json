@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Ομάδα %s, πακέτα: %s, συμπτυγμένη",
 	"pack-tree.edit_groups": "Επεξεργασία ομάδων",
 	"pack-tree.rename": "Μετονομασία ομάδας",
+	"pack-tree.options.move_outside_editing": "Μετακίνηση εκτός επεξεργασίας (πειρ.)",
+	"pack-tree.options.move_outside_editing.tooltip": "Πειραματικό: τα βέλη μετακινούν πακέτα και ομάδες και εκτός Επεξεργασίας ομάδων.",
 	"pack-tree.options.icons": "Εικονίδια ομάδων",
 	"pack-tree.options.icons.stack": "Στοίβα",
 	"pack-tree.options.icons.grid": "Πλέγμα",

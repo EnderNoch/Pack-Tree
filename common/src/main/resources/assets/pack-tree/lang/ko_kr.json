@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "그룹 %s, 팩 %s개, 접힘",
 	"pack-tree.edit_groups": "그룹 편집",
 	"pack-tree.rename": "그룹 이름 변경",
+	"pack-tree.options.move_outside_editing": "편집 외 이동 (실험적)",
+	"pack-tree.options.move_outside_editing.tooltip": "실험적: 그룹 편집 밖에서도 화살표로 팩과 그룹을 옮깁니다.",
 	"pack-tree.options.icons": "그룹 아이콘",
 	"pack-tree.options.icons.stack": "겹치기",
 	"pack-tree.options.icons.grid": "격자",

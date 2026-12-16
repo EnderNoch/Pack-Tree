@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Grupo %s, %s pacotes, recolhido",
 	"pack-tree.edit_groups": "Editar grupos",
 	"pack-tree.rename": "Mudar o nome do grupo",
+	"pack-tree.options.move_outside_editing": "Mover fora da edição (experimental)",
+	"pack-tree.options.move_outside_editing.tooltip": "Experimental: as setas também movem pacotes e grupos fora de Editar grupos.",
 	"pack-tree.options.icons": "Ícones dos grupos",
 	"pack-tree.options.icons.stack": "Pilha",
 	"pack-tree.options.icons.grid": "Grelha",

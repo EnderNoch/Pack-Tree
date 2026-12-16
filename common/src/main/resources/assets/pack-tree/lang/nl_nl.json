@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Groep %s, %s pakketten, ingeklapt",
 	"pack-tree.edit_groups": "Groepen bewerken",
 	"pack-tree.rename": "Groep hernoemen",
+	"pack-tree.options.move_outside_editing": "Verplaatsen buiten bewerken (experimenteel)",
+	"pack-tree.options.move_outside_editing.tooltip": "Experimenteel: de pijlen verplaatsen pakketten en groepen ook buiten Groepen bewerken.",
 	"pack-tree.options.icons": "Groepspictogrammen",
 	"pack-tree.options.icons.stack": "Stapel",
 	"pack-tree.options.icons.grid": "Raster",

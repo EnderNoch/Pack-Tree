@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Gruppe %s, %s pakker, skjult",
 	"pack-tree.edit_groups": "Rediger grupper",
 	"pack-tree.rename": "Gi nytt navn til gruppe",
+	"pack-tree.options.move_outside_editing": "Flytt utenfor redigering (eksperimentell)",
+	"pack-tree.options.move_outside_editing.tooltip": "Eksperimentell: pilene flytter pakker og grupper også utenfor Rediger grupper.",
 	"pack-tree.options.icons": "Gruppeikoner",
 	"pack-tree.options.icons.stack": "Stabel",
 	"pack-tree.options.icons.grid": "Rutenett",

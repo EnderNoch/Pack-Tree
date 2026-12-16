@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Grupo %s, %s paquetes, plegado",
 	"pack-tree.edit_groups": "Editar grupos",
 	"pack-tree.rename": "Renombrar grupo",
+	"pack-tree.options.move_outside_editing": "Mover fuera de edición (experimental)",
+	"pack-tree.options.move_outside_editing.tooltip": "Experimental: las flechas también mueven paquetes y grupos fuera de Editar grupos.",
 	"pack-tree.options.icons": "Iconos de grupos",
 	"pack-tree.options.icons.stack": "Pila",
 	"pack-tree.options.icons.grid": "Cuadrícula",

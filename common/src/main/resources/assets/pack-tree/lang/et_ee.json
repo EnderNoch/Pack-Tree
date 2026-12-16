@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Rühm %s, pakke: %s, ahendatud",
 	"pack-tree.edit_groups": "Muuda rühmi",
 	"pack-tree.rename": "Nimeta rühm ümber",
+	"pack-tree.options.move_outside_editing": "Liigutamine väljaspool muutmist (katseline)",
+	"pack-tree.options.move_outside_editing.tooltip": "Katseline: nooled liigutavad pakke ja rühmi ka väljaspool Muuda rühmi.",
 	"pack-tree.options.icons": "Rühmade ikoonid",
 	"pack-tree.options.icons.stack": "Virn",
 	"pack-tree.options.icons.grid": "Ruudustik",

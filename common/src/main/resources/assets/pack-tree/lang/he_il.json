@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "קבוצה %s, %s חבילות, מכווצת",
 	"pack-tree.edit_groups": "ערוך קבוצות",
 	"pack-tree.rename": "שנה שם קבוצה",
+	"pack-tree.options.move_outside_editing": "הזזה מחוץ לעריכה (ניסיוני)",
+	"pack-tree.options.move_outside_editing.tooltip": "ניסיוני: החצים מזיזים חבילות וקבוצות גם מחוץ לעריכת קבוצות.",
 	"pack-tree.options.icons": "סמלי קבוצות",
 	"pack-tree.options.icons.stack": "ערימה",
 	"pack-tree.options.icons.grid": "רשת",

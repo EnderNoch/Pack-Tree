@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Grup %s, %s paket, daraltılmış",
 	"pack-tree.edit_groups": "Grupları Düzenle",
 	"pack-tree.rename": "Grubu Yeniden Adlandır",
+	"pack-tree.options.move_outside_editing": "Düzenleme Dışında Taşı (Deneysel)",
+	"pack-tree.options.move_outside_editing.tooltip": "Deneysel: oklar paketleri ve grupları Grupları Düzenle dışında da taşır.",
 	"pack-tree.options.icons": "Grup Simgeleri",
 	"pack-tree.options.icons.stack": "Yığın",
 	"pack-tree.options.icons.grid": "Izgara",

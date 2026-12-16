@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Група %s, пакета: %s, скупљена",
 	"pack-tree.edit_groups": "Уреди групе",
 	"pack-tree.rename": "Преименуј групу",
+	"pack-tree.options.move_outside_editing": "Померање ван уређивања (експ.)",
+	"pack-tree.options.move_outside_editing.tooltip": "Експериментално: стрелице померају пакете и групе и ван „Уреди групе“.",
 	"pack-tree.options.icons": "Иконе група",
 	"pack-tree.options.icons.stack": "Гомила",
 	"pack-tree.options.icons.grid": "Мрежа",

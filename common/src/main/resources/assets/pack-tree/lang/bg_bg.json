@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Група %s, пакети: %s, свита",
 	"pack-tree.edit_groups": "Редактирай групите",
 	"pack-tree.rename": "Преименувай групата",
+	"pack-tree.options.move_outside_editing": "Местене извън редактиране (експ.)",
+	"pack-tree.options.move_outside_editing.tooltip": "Експериментално: стрелките местят пакети и групи и извън „Редактирай групите“.",
 	"pack-tree.options.icons": "Икони на групите",
 	"pack-tree.options.icons.stack": "Купчина",
 	"pack-tree.options.icons.grid": "Мрежа",

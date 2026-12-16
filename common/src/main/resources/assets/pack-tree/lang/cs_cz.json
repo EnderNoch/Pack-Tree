@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Skupina %s, balíčky: %s, sbalená",
 	"pack-tree.edit_groups": "Upravit skupiny",
 	"pack-tree.rename": "Přejmenovat skupinu",
+	"pack-tree.options.move_outside_editing": "Přesouvání mimo úpravy (experimentální)",
+	"pack-tree.options.move_outside_editing.tooltip": "Experimentální: šipky přesouvají balíčky a skupiny i mimo Upravit skupiny.",
 	"pack-tree.options.icons": "Ikony skupin",
 	"pack-tree.options.icons.stack": "Hromádka",
 	"pack-tree.options.icons.grid": "Mřížka",

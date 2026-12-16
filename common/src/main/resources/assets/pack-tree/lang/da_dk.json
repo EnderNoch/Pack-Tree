@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Gruppe %s, %s pakker, foldet sammen",
 	"pack-tree.edit_groups": "Rediger grupper",
 	"pack-tree.rename": "Omdøb gruppe",
+	"pack-tree.options.move_outside_editing": "Flyt uden for redigering (eksperimentel)",
+	"pack-tree.options.move_outside_editing.tooltip": "Eksperimentel: pilene flytter pakker og grupper også uden for Rediger grupper.",
 	"pack-tree.options.icons": "Gruppeikoner",
 	"pack-tree.options.icons.stack": "Stak",
 	"pack-tree.options.icons.grid": "Gitter",

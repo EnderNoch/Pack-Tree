@@ -2,7 +2,7 @@ package pl.endernoch.packtree;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.resources.Identifier;
 
 /**
@@ -93,7 +93,7 @@ public final class PackTreeIcons {
 		graphics.pose().pushMatrix();
 		graphics.pose().translate(x + offset / (float) guiScale, y + offset / (float) guiScale);
 		graphics.pose().scale(texel / (float) guiScale, texel / (float) guiScale);
-		graphics.blitSprite(RenderPipelines.GUI_TEXTURED, sprite, 0, 0, CHECKBOX_TEXTURE, CHECKBOX_TEXTURE);
+		graphics.blitSprite(GuiPipeline.TEXTURED, sprite, 0, 0, CHECKBOX_TEXTURE, CHECKBOX_TEXTURE);
 		if (state == CheckState.PARTIAL) {
 			graphics.fill(5, 9, CHECKBOX_TEXTURE - 5, 11, 0xFFFFFFFF);
 		}
@@ -111,7 +111,7 @@ public final class PackTreeIcons {
 		graphics.pose().pushMatrix();
 		graphics.pose().translate(x + offset / (float) guiScale, y + offset / (float) guiScale);
 		graphics.pose().scale(texel / (float) guiScale, texel / (float) guiScale);
-		graphics.blit(RenderPipelines.GUI_TEXTURED, texture, 0, 0, 0.0F, 0.0F, textureSize, textureSize, textureSize, textureSize);
+		graphics.blit(GuiPipeline.TEXTURED, texture, 0, 0, 0.0F, 0.0F, textureSize, textureSize, textureSize, textureSize);
 		graphics.pose().popMatrix();
 	}
 
@@ -122,9 +122,9 @@ public final class PackTreeIcons {
 		int drawX = x - icon.left;
 		int drawY = y - icon.top;
 		if (icon.guiSprite) {
-			graphics.blitSprite(RenderPipelines.GUI_TEXTURED, texture, drawX, drawY, icon.size, icon.size, color);
+			graphics.blitSprite(GuiPipeline.TEXTURED, texture, drawX, drawY, icon.size, icon.size, color);
 		} else {
-			graphics.blit(RenderPipelines.GUI_TEXTURED, texture, drawX, drawY, 0.0F, 0.0F, icon.size, icon.size, icon.size, icon.size, color);
+			graphics.blit(GuiPipeline.TEXTURED, texture, drawX, drawY, 0.0F, 0.0F, icon.size, icon.size, icon.size, icon.size, color);
 		}
 	}
 }

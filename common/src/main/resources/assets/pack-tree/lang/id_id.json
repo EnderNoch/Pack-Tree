@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Grup %s, %s paket, diciutkan",
 	"pack-tree.edit_groups": "Edit Grup",
 	"pack-tree.rename": "Ganti Nama Grup",
+	"pack-tree.options.move_outside_editing": "Pindah di Luar Edit (Eksperimental)",
+	"pack-tree.options.move_outside_editing.tooltip": "Eksperimental: panah juga memindahkan paket dan grup di luar Edit Grup.",
 	"pack-tree.options.icons": "Ikon Grup",
 	"pack-tree.options.icons.stack": "Tumpukan",
 	"pack-tree.options.icons.grid": "Kisi",

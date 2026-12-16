@@ -4,6 +4,8 @@ import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.packs.PackSelectionModel;
 import net.minecraft.client.gui.screens.packs.TransferableSelectionList;
 import net.minecraft.client.input.KeyEvent;
+import net.minecraft.client.gui.GuiPipeline;
+import net.minecraft.resources.Identifier;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -21,6 +23,15 @@ import pl.endernoch.packtree.PackTreeList;
 
 @Mixin(TransferableSelectionList.PackEntry.class)
 public class PackEntryMixin {
+	@Unique
+	private static final Identifier MOVE_UP = Identifier.withDefaultNamespace("transferable_list/move_up");
+	@Unique
+	private static final Identifier MOVE_UP_HIGHLIGHTED = Identifier.withDefaultNamespace("transferable_list/move_up_highlighted");
+	@Unique
+	private static final Identifier MOVE_DOWN = Identifier.withDefaultNamespace("transferable_list/move_down");
+	@Unique
+	private static final Identifier MOVE_DOWN_HIGHLIGHTED = Identifier.withDefaultNamespace("transferable_list/move_down_highlighted");
+
 
 	@Shadow
 	@Final
@@ -52,7 +63,9 @@ public class PackEntryMixin {
 
 	// A ticked pack is framed the way vanilla frames the selected row: white outline, black inside.
 	@Inject(method = "extractContent", at = @At("HEAD"))
-	private void packtree$drawTicked(GuiGraphicsExtractor graphics, int mouseX, int mouseY, boolean hovered, float a, CallbackInfo ci) {
+	private void packtree$drawTicked(GuiGraphicsExtractor graphics, boolean hovered, CallbackInfo ci) {
+		int mouseX = graphics.mouseX();
+		int mouseY = graphics.mouseY();
 		if (!this.packtree$editing() || !((PackTreeList) this.parent).packtree$isMarked(this.pack.getId())) {
 			return;
 		}
@@ -67,19 +80,31 @@ public class PackEntryMixin {
 
 	// The checkbox sits on the pack's icon, on the left, away from other mods' buttons on the right.
 	@Inject(method = "extractContent", at = @At("TAIL"))
-	private void packtree$drawCheckbox(GuiGraphicsExtractor graphics, int mouseX, int mouseY, boolean hovered, float a, CallbackInfo ci) {
+	private void packtree$drawCheckbox(GuiGraphicsExtractor graphics, boolean hovered, CallbackInfo ci) {
+		int mouseX = graphics.mouseX();
+		int mouseY = graphics.mouseY();
 		if (!this.packtree$editing()) {
 			return;
 		}
 		TransferableSelectionList.PackEntry self = (TransferableSelectionList.PackEntry) (Object) this;
 		int x = self.getContentX();
 		int y = self.getContentY();
-		boolean ticked = ((PackTreeList) this.parent).packtree$isMarked(this.pack.getId());
-		boolean overRow = hovered && mouseX < self.getContentRight() - ChildPackEntry.RIGHT_BUTTONS_ROOM;
-		// In the middle of the darkened icon.
+		PackTreeList list = (PackTreeList) this.parent;
+		boolean ticked = list.packtree$isMarked(this.pack.getId());
+		int relX = mouseX - x;
+		int relY = mouseY - y;
+		boolean overArrows = hovered && relX >= 16 && relX < 32 && relY >= 0 && relY < 32;
+		boolean overRow = hovered && !overArrows && mouseX < self.getContentRight() - ChildPackEntry.RIGHT_BUTTONS_ROOM;
 		graphics.fill(x, y, x + 32, y + 32, 0x90000000);
-		PackTreeIcons.checkbox(graphics, x, y, 32,
+		// Checkbox in the middle of the icon's left half, the vanilla move arrows on its right half.
+		PackTreeIcons.checkbox(graphics, x, y + 8, 16,
 			ticked ? PackTreeIcons.CheckState.CHECKED : PackTreeIcons.CheckState.EMPTY, overRow);
+		if (list.packtree$canMove(this.pack, true)) {
+			graphics.blitSprite(GuiPipeline.TEXTURED, overArrows && relY < 16 ? MOVE_UP_HIGHLIGHTED : MOVE_UP, x, y, 32, 32);
+		}
+		if (list.packtree$canMove(this.pack, false)) {
+			graphics.blitSprite(GuiPipeline.TEXTURED, overArrows && relY >= 16 ? MOVE_DOWN_HIGHLIGHTED : MOVE_DOWN, x, y, 32, 32);
+		}
 	}
 
 	// The up / down arrows (and Shift+arrow keys) follow the tree when there are groups: a pack passes the pack

@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Skupina %s, paketov: %s, strnjena",
 	"pack-tree.edit_groups": "Uredi skupine",
 	"pack-tree.rename": "Preimenuj skupino",
+	"pack-tree.options.move_outside_editing": "Premikanje zunaj urejanja (eksp.)",
+	"pack-tree.options.move_outside_editing.tooltip": "Eksperimentalno: puščice premikajo pakete in skupine tudi zunaj Uredi skupine.",
 	"pack-tree.options.icons": "Ikone skupin",
 	"pack-tree.options.icons.stack": "Kup",
 	"pack-tree.options.icons.grid": "Mreža",

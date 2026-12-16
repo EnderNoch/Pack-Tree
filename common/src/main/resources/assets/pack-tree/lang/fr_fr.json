@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Groupe %s, %s packs, replié",
 	"pack-tree.edit_groups": "Modifier les groupes",
 	"pack-tree.rename": "Renommer le groupe",
+	"pack-tree.options.move_outside_editing": "Déplacer hors édition (expérimental)",
+	"pack-tree.options.move_outside_editing.tooltip": "Expérimental : les flèches déplacent aussi les packs et groupes hors de Modifier les groupes.",
 	"pack-tree.options.icons": "Icônes des groupes",
 	"pack-tree.options.icons.stack": "Pile",
 	"pack-tree.options.icons.grid": "Grille",

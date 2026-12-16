@@ -23,12 +23,12 @@ public class IconButton extends Button {
 	}
 
 	@Override
-	protected void extractContents(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float a) {
+	protected void extractContents(GuiGraphicsExtractor graphics) {
 		this.extractDefaultSprite(graphics);
 		// Placed like the icon on Mod Menu's settings button: centred in the button's light part (its lower 3 rows
 		// are the shadow), a 13 pixel tall icon from row 3 like that one.
 		int x = this.getX() + (this.getWidth() - this.icon.width() + 1) / 2;
 		int y = this.getY() + 2 + (14 - this.icon.height() + 1) / 2;
-		PackTreeIcons.icon(graphics, this.icon, x, y, this.active, this.isHoveredOrFocused());
+		PackTreeIcons.icon(graphics, this.icon, x, y, this.active, (this.isHovered() || this.isFocused()));
 	}
 }

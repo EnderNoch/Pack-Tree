@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Nhóm %s, %s gói, đã thu gọn",
 	"pack-tree.edit_groups": "Chỉnh sửa nhóm",
 	"pack-tree.rename": "Đổi tên nhóm",
+	"pack-tree.options.move_outside_editing": "Di chuyển ngoài chỉnh sửa (thử nghiệm)",
+	"pack-tree.options.move_outside_editing.tooltip": "Thử nghiệm: mũi tên cũng di chuyển gói và nhóm ngoài Chỉnh sửa nhóm.",
 	"pack-tree.options.icons": "Biểu tượng nhóm",
 	"pack-tree.options.icons.stack": "Chồng",
 	"pack-tree.options.icons.grid": "Lưới",

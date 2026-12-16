@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "グループ %s、%s 個のパック、折りたたみ",
 	"pack-tree.edit_groups": "グループを編集",
 	"pack-tree.rename": "グループ名を変更",
+	"pack-tree.options.move_outside_editing": "編集外で移動（実験的）",
+	"pack-tree.options.move_outside_editing.tooltip": "実験的：グループを編集の外でも矢印でパックとグループを移動します。",
 	"pack-tree.options.icons": "グループのアイコン",
 	"pack-tree.options.icons.stack": "重ねる",
 	"pack-tree.options.icons.grid": "グリッド",

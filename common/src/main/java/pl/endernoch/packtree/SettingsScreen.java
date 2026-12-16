@@ -67,8 +67,15 @@ public class SettingsScreen extends OptionsSubScreen {
 			settings.countAllLevels,
 			value -> settings.countAllLevels = value
 		);
+		OptionInstance<Boolean> moveOutside = OptionInstance.createBoolean(
+			"pack-tree.options.move_outside_editing",
+			OptionInstance.cachedConstantTooltip(Component.translatable("pack-tree.options.move_outside_editing.tooltip")),
+			settings.moveOutsideEditing,
+			value -> settings.moveOutsideEditing = value
+		);
 		this.list.addSmall(icons, stackIcons);
 		this.list.addSmall(counter, countAll);
+		this.list.addBig(moveOutside);
 		this.stackIconsOption = stackIcons;
 		this.countDepthOption = countAll;
 		this.updateActive();

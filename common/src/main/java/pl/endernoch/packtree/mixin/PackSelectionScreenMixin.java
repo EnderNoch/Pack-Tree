@@ -159,11 +159,11 @@ public abstract class PackSelectionScreenMixin extends Screen implements PackTre
 			return;
 		}
 		boolean editing = this.packtree$editing;
-		this.packtree$newGroup.visible = !editing;
-		this.packtree$expandAll.visible = !editing;
-		this.packtree$collapseAll.visible = !editing;
-		this.packtree$confirm.visible = editing;
-		this.packtree$cancel.visible = editing;
+		this.packtree$newGroup.setVisible(!editing);
+		this.packtree$expandAll.setVisible(!editing);
+		this.packtree$collapseAll.setVisible(!editing);
+		this.packtree$confirm.setVisible(editing);
+		this.packtree$cancel.setVisible(editing);
 		// Expand / Collapse All only do something when a list has a group.
 		boolean hasGroups = false;
 		for (TransferableSelectionList each : new TransferableSelectionList[] {this.selectedPackList, this.availablePackList}) {

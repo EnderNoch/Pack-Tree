@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Kumpulan %s, %s pek, diruntuhkan",
 	"pack-tree.edit_groups": "Sunting Kumpulan",
 	"pack-tree.rename": "Namakan Semula Kumpulan",
+	"pack-tree.options.move_outside_editing": "Alih di Luar Suntingan (Eksperimen)",
+	"pack-tree.options.move_outside_editing.tooltip": "Eksperimen: anak panah juga mengalihkan pek dan kumpulan di luar Sunting Kumpulan.",
 	"pack-tree.options.icons": "Ikon Kumpulan",
 	"pack-tree.options.icons.stack": "Timbunan",
 	"pack-tree.options.icons.grid": "Grid",

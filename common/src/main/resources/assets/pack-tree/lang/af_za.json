@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Groep %s, %s pakke, toegevou",
 	"pack-tree.edit_groups": "Wysig groepe",
 	"pack-tree.rename": "Hernoem groep",
+	"pack-tree.options.move_outside_editing": "Skuif buite redigering (eksperimenteel)",
+	"pack-tree.options.move_outside_editing.tooltip": "Eksperimenteel: die pyle skuif pakke en groepe ook buite Wysig groepe.",
 	"pack-tree.options.icons": "Groepikone",
 	"pack-tree.options.icons.stack": "Stapel",
 	"pack-tree.options.icons.grid": "Rooster",

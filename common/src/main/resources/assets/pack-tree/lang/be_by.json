@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Група %s, набораў: %s, згорнута",
 	"pack-tree.edit_groups": "Рэдагаваць групы",
 	"pack-tree.rename": "Перайменаваць групу",
+	"pack-tree.options.move_outside_editing": "Перамяшчэнне па-за рэдагаваннем (эксп.)",
+	"pack-tree.options.move_outside_editing.tooltip": "Эксперыментальна: стрэлкі перамяшчаюць наборы і групы і па-за «Рэдагаваць групы».",
 	"pack-tree.options.icons": "Значкі груп",
 	"pack-tree.options.icons.stack": "Стос",
 	"pack-tree.options.icons.grid": "Сетка",

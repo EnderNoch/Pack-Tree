@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Grup %s, %s paquets, plegat",
 	"pack-tree.edit_groups": "Edita els grups",
 	"pack-tree.rename": "Canvia el nom del grup",
+	"pack-tree.options.move_outside_editing": "Moure fora d'edició (experimental)",
+	"pack-tree.options.move_outside_editing.tooltip": "Experimental: les fletxes també mouen paquets i grups fora d'Edita els grups.",
 	"pack-tree.options.icons": "Icones dels grups",
 	"pack-tree.options.icons.stack": "Pila",
 	"pack-tree.options.icons.grid": "Quadrícula",

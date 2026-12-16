@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "گروه %s، %s بسته، بسته",
 	"pack-tree.edit_groups": "ویرایش گروه‌ها",
 	"pack-tree.rename": "تغییر نام گروه",
+	"pack-tree.options.move_outside_editing": "جابه‌جایی بیرون از ویرایش (آزمایشی)",
+	"pack-tree.options.move_outside_editing.tooltip": "آزمایشی: پیکان‌ها بیرون از ویرایش گروه‌ها هم بسته‌ها و گروه‌ها را جابه‌جا می‌کنند.",
 	"pack-tree.options.icons": "نمادهای گروه",
 	"pack-tree.options.icons.stack": "پشته",
 	"pack-tree.options.icons.grid": "شبکه",

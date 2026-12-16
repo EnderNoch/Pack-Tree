@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Gruppe %s, %s Pakete, eingeklappt",
 	"pack-tree.edit_groups": "Gruppen bearbeiten",
 	"pack-tree.rename": "Gruppe umbenennen",
+	"pack-tree.options.move_outside_editing": "Verschieben außerhalb (experimentell)",
+	"pack-tree.options.move_outside_editing.tooltip": "Experimentell: Die Pfeile verschieben Pakete und Gruppen auch außerhalb von Gruppen bearbeiten.",
 	"pack-tree.options.icons": "Gruppensymbole",
 	"pack-tree.options.icons.stack": "Stapel",
 	"pack-tree.options.icons.grid": "Raster",

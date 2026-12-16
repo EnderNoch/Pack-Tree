@@ -10,6 +10,8 @@
 	"pack-tree.narration.closed": "Grupo %s, %s pakoj, faldita",
 	"pack-tree.edit_groups": "Redakti grupojn",
 	"pack-tree.rename": "Renomi grupon",
+	"pack-tree.options.move_outside_editing": "Movi ekster redaktado (eksperimenta)",
+	"pack-tree.options.move_outside_editing.tooltip": "Eksperimenta: la sagoj movas pakojn kaj grupojn ankaŭ ekster Redakti grupojn.",
 	"pack-tree.options.icons": "Grupaj piktogramoj",
 	"pack-tree.options.icons.stack": "Stako",
 	"pack-tree.options.icons.grid": "Krado",
